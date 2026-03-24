@@ -1,0 +1,3829 @@
+{
+  "id": "dus-deneme-mart-2026",
+  "slug": "dus-deneme-mart-2026",
+  "title": "DUS Deneme Sınavı",
+  "subtitle": "Gerçek zamanlı sınav microsite veri seti",
+  "description": "DUSNote için hazırlanan bağımsız deneme sınavı microsite veri seti.",
+  "durationMinutes": 150,
+  "questionCount": 120,
+  "source": {
+    "fileName": "DUS_Deneme_Sinavi.pdf",
+    "pageCount": 32
+  },
+  "sections": [
+    {
+      "id": "temel-bilimler",
+      "title": "Temel Bilimler",
+      "questionCount": 40
+    },
+    {
+      "id": "klinik-bilimler",
+      "title": "Klinik Bilimler",
+      "questionCount": 80
+    }
+  ],
+  "subjects": [
+    {
+      "id": "anatomi",
+      "title": "Anatomi",
+      "questionCount": 6
+    },
+    {
+      "id": "histoloji-ve-embriyoloji",
+      "title": "Histoloji ve Embriyoloji",
+      "questionCount": 4
+    },
+    {
+      "id": "fizyoloji",
+      "title": "Fizyoloji",
+      "questionCount": 6
+    },
+    {
+      "id": "biyokimya",
+      "title": "Biyokimya",
+      "questionCount": 6
+    },
+    {
+      "id": "mikrobiyoloji",
+      "title": "Mikrobiyoloji",
+      "questionCount": 6
+    },
+    {
+      "id": "patoloji",
+      "title": "Patoloji",
+      "questionCount": 4
+    },
+    {
+      "id": "farmakoloji",
+      "title": "Farmakoloji",
+      "questionCount": 4
+    },
+    {
+      "id": "tibbi-biyoloji-ve-genetik",
+      "title": "Tıbbi Biyoloji ve Genetik",
+      "questionCount": 4
+    },
+    {
+      "id": "restoratif-dis-tedavisi",
+      "title": "Restoratif Diş Tedavisi",
+      "questionCount": 10
+    },
+    {
+      "id": "protetik-dis-tedavisi",
+      "title": "Protetik Diş Tedavisi",
+      "questionCount": 10
+    },
+    {
+      "id": "agiz-dis-ve-cene-cerrahisi",
+      "title": "Ağız, Diş ve Çene Cerrahisi",
+      "questionCount": 10
+    },
+    {
+      "id": "agiz-dis-ve-cene-radyolojisi",
+      "title": "Ağız, Diş ve Çene Radyolojisi",
+      "questionCount": 10
+    },
+    {
+      "id": "periodontoloji",
+      "title": "Periodontoloji",
+      "questionCount": 10
+    },
+    {
+      "id": "ortodonti",
+      "title": "Ortodonti",
+      "questionCount": 10
+    },
+    {
+      "id": "endodonti",
+      "title": "Endodonti",
+      "questionCount": 10
+    },
+    {
+      "id": "cocuk-dis-hekimligi-pedodonti",
+      "title": "Çocuk Diş Hekimliği - Pedodonti",
+      "questionCount": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-001",
+      "number": 1,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Musculus masseter'in derin kısmının origo ve insertio'su göz önüne alındığında, bu kasın temel hareketi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibulanın protrüzyonu"
+        },
+        {
+          "key": "B",
+          "text": "Mandibulanın retrüzyonu"
+        },
+        {
+          "key": "C",
+          "text": "Mandibulanın elevasyonu"
+        },
+        {
+          "key": "D",
+          "text": "Mandibulanın lateral deviasyonu"
+        },
+        {
+          "key": "E",
+          "text": "Mandibulanın depresyonu"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "M. masseter'in hem yüzeyel hem derin kısmı mandibulanın elevasyonunu (ağız kapatma) sağlar. Derin kısmı ayrıca retrüzyon hareketine de katkıda bulunur, ancak temel fonksiyonu elevasyondur."
+    },
+    {
+      "id": "q-002",
+      "number": 2,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Foramen ovale'den geçen yapı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nervus maxillaris (V2)"
+        },
+        {
+          "key": "B",
+          "text": "Nervus mandibularis (V3)"
+        },
+        {
+          "key": "C",
+          "text": "Arteria meningea media"
+        },
+        {
+          "key": "D",
+          "text": "Nervus opticus"
+        },
+        {
+          "key": "E",
+          "text": "Nervus facialis"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Foramen ovale'den n. mandibularis (V3) ve accessory meningeal arter geçer. A. meningea media foramen spinosum'dan, n. maxillaris (V2) foramen rotundum'dan geçer."
+    },
+    {
+      "id": "q-003",
+      "number": 3,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Arteria facialis'in yüzdeki seyrinde, aşağıdaki yapılardan hangisinin üzerinden geçmez?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Corpus mandibulae"
+        },
+        {
+          "key": "B",
+          "text": "Musculus buccinator"
+        },
+        {
+          "key": "C",
+          "text": "Angulus oris"
+        },
+        {
+          "key": "D",
+          "text": "Musculus temporalis"
+        },
+        {
+          "key": "E",
+          "text": "Ala nasi"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "A. facialis mandibula alt kenarını geçtikten sonra m. buccinator üzerinden, angulus oris yakınından ve burun kanadına doğru seyreder. M. temporalis fossa temporalis'te bulunur ve a. facialis'in seyri üzerinde değildir."
+    },
+    {
+      "id": "q-004",
+      "number": 4,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Palatum durum'un arka 2/3'ünün duyusal innervasyonunu sağlayan sinir aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nervus nasopalatinus"
+        },
+        {
+          "key": "B",
+          "text": "Nervus palatinus major"
+        },
+        {
+          "key": "C",
+          "text": "Nervus palatinus minor"
+        },
+        {
+          "key": "D",
+          "text": "Nervus buccalis"
+        },
+        {
+          "key": "E",
+          "text": "Nervus alveolaris superior posterior"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "N. palatinus major (büyük palatin sinir), foramen palatinum majus'tan geçerek sert damağın arka 2/3'ünün duyusal innervasyonunu sağlar. Ön 1/3 ise n. nasopalatinus tarafından innerve edilir."
+    },
+    {
+      "id": "q-005",
+      "number": 5,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Temporomandibular eklem (TME) diskusunun posterior attachment (bilaminar zone) yapısı ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sadece elastik liflerden oluşur"
+        },
+        {
+          "key": "B",
+          "text": "Avasküler ve sinir içermez"
+        },
+        {
+          "key": "C",
+          "text": "Üst laminası temporal kemiğe, alt laminası kondil boynuna tutunur"
+        },
+        {
+          "key": "D",
+          "text": "Retrodiskal doku yalnızca ağız kapalıyken sıkışır"
+        },
+        {
+          "key": "E",
+          "text": "Diskusun en kalın bölgesidir"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Bilaminar zone'un superior laminası (stratum superius) elastik liflerden oluşup temporal kemiğe, inferior laminası (stratum inferius) kollajen liflerden oluşup kondil boynuna tutunur. Bu bölge vasküler ve sinir bakımından zengindir."
+    },
+    {
+      "id": "q-006",
+      "number": 6,
+      "section": "temel-bilimler",
+      "subject": "Anatomi",
+      "prompt": "Aşağıdaki kaslardan hangisi hem mandibula elevasyonuna hem de protrüzyonuna katkıda bulunur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Musculus temporalis (posterior kısım)"
+        },
+        {
+          "key": "B",
+          "text": "Musculus pterygoideus lateralis (superior baş)"
+        },
+        {
+          "key": "C",
+          "text": "Musculus pterygoideus medialis"
+        },
+        {
+          "key": "D",
+          "text": "Musculus digastricus (anterior belly)"
+        },
+        {
+          "key": "E",
+          "text": "Musculus mylohyoideus"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "M. pterygoideus medialis mandibulayı eleve eder ve bilateral kasıldığında protrüzyon hareketine yardımcı olur. M. temporalis posterior kısmı retrüzyon, m. pterygoideus lateralis ise depresyon ve protrüzyon yapar."
+    },
+    {
+      "id": "q-007",
+      "number": 7,
+      "section": "temel-bilimler",
+      "subject": "Histoloji ve Embriyoloji",
+      "prompt": "Diş gelişimi sırasında mine organının iç mine epiteli hücrelerinin farklılaşarak ameloblast haline gelmesini indükleyen yapı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dış mine epiteli"
+        },
+        {
+          "key": "B",
+          "text": "Stellat retikulum"
+        },
+        {
+          "key": "C",
+          "text": "Dental papilla mezenkimi"
+        },
+        {
+          "key": "D",
+          "text": "Dental lamina"
+        },
+        {
+          "key": "E",
+          "text": "Stratum intermedium"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Dental papilla mezenkiminden gelen sinyaller, iç mine epitel hücrelerinin ameloblastlara farklılaşmasını indükler. Bu, epitel-mezenkim etkileşiminin klasik bir örneğidir (resiprokal indüksiyon)."
+    },
+    {
+      "id": "q-008",
+      "number": 8,
+      "section": "temel-bilimler",
+      "subject": "Histoloji ve Embriyoloji",
+      "prompt": "Sement-mine birleşimi (CEJ) ile ilgili aşağıdaki ifadelerden hangisi en sık görülen varyasyondur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mine ve sement arasında boşluk kalır (dentin açıkta kalır)"
+        },
+        {
+          "key": "B",
+          "text": "Mine ve sement uç uca birleşir"
+        },
+        {
+          "key": "C",
+          "text": "Sement mineyi örter"
+        },
+        {
+          "key": "D",
+          "text": "Mine sementi örter"
+        },
+        {
+          "key": "E",
+          "text": "Her dişte aynı patern görülür"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "CEJ'de en sık görülen varyasyon sementin mineyi örtmesidir (%60-65). İkinci sıklıkla uç uca birleşme (%30), en az olarak da aralarında boşluk kalması (%5-10) görülür."
+    },
+    {
+      "id": "q-009",
+      "number": 9,
+      "section": "temel-bilimler",
+      "subject": "Histoloji ve Embriyoloji",
+      "prompt": "Birinci brankial arkus (Meckel kıkırdağı) aşağıdaki kemiklerden hangisinin oluşumuna katkıda bulunmaz?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Malleus"
+        },
+        {
+          "key": "B",
+          "text": "İncus"
+        },
+        {
+          "key": "C",
+          "text": "Mandibula"
+        },
+        {
+          "key": "D",
+          "text": "Stapes"
+        },
+        {
+          "key": "E",
+          "text": "Sfenomandibular ligament"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Stapes ikinci brankial arkustan (Reichert kıkırdağı) gelişir. Malleus, incus, mandibula gövdesi ve sfenomandibular ligament birinci brankial arkustan (Meckel kıkırdağı) köken alır."
+    },
+    {
+      "id": "q-010",
+      "number": 10,
+      "section": "temel-bilimler",
+      "subject": "Histoloji ve Embriyoloji",
+      "prompt": "Mine matriksinin organik yapısında en fazla bulunan protein aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kollajen Tip I"
+        },
+        {
+          "key": "B",
+          "text": "Enamelin"
+        },
+        {
+          "key": "C",
+          "text": "Amelogenin"
+        },
+        {
+          "key": "D",
+          "text": "Tuftelin"
+        },
+        {
+          "key": "E",
+          "text": "Ameloblastin"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Mine matriksinin organik bileşenlerinin yaklaşık %90'ını amelogenin oluşturur. Amelogeninler mine kristallerinin büyümesini ve organizasyonunu düzenleyen hidrofobik proteinlerdir. Olgunlaşma aşamasında proteazlar tarafından büyük ölçüde yıkılırlar."
+    },
+    {
+      "id": "q-011",
+      "number": 11,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Tükürük bezlerinin parasempatik uyarılması sonucu salgılanan tükürüğün özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Az miktarda ve viskoz tükürük salgılanır"
+        },
+        {
+          "key": "B",
+          "text": "Bol miktarda ve seröz tükürük salgılanır"
+        },
+        {
+          "key": "C",
+          "text": "Protein içeriği yüksek, hacim düşüktür"
+        },
+        {
+          "key": "D",
+          "text": "IgA düzeyi azalır"
+        },
+        {
+          "key": "E",
+          "text": "Amilaz salgısı tamamen durur"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Parasempatik stimülasyon, vazodilatasyona neden olarak bol miktarda seröz (sulu) tükürük salgılanmasına yol açar. Sempatik stimülasyon ise az miktarda, proteincezengin, viskoz tükürük salgılanmasına neden olur."
+    },
+    {
+      "id": "q-012",
+      "number": 12,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Ağrı iletiminde birinci (hızlı) ağrıyı ileten sinir lifleri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "C lifleri"
+        },
+        {
+          "key": "B",
+          "text": "A-alfa lifleri"
+        },
+        {
+          "key": "C",
+          "text": "A-delta lifleri"
+        },
+        {
+          "key": "D",
+          "text": "A-beta lifleri"
+        },
+        {
+          "key": "E",
+          "text": "B lifleri"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "A-delta lifleri ince miyelinli olup hızlı (birinci) ağrıyı iletir. Bu ağrı keskin ve lokalize edilebilir niteliktedir. C lifleri ise miyelinsiz olup yavaş (ikinci), künt ve yaygın ağrıyı iletir."
+    },
+    {
+      "id": "q-013",
+      "number": 13,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Koagülasyon kaskadında dişeti cerrahisi sonrası kanama durmasında temel rol oynayan trombosit fonksiyonu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fibrinoliz aktivasyonu"
+        },
+        {
+          "key": "B",
+          "text": "Adezyon, agregasyon ve salgılama"
+        },
+        {
+          "key": "C",
+          "text": "Antitrombin III sentezi"
+        },
+        {
+          "key": "D",
+          "text": "Plazminojen aktivasyonu"
+        },
+        {
+          "key": "E",
+          "text": "Protein C aktivasyonu"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Trombositler damar hasarında önce kolajene adezyon, ardından birbirleriyle agregasyon ve yoğun granüllerden ADP, tromboksan A2 gibi maddelerin salgılanması ile primer hemostaz tıkacını oluşturur."
+    },
+    {
+      "id": "q-014",
+      "number": 14,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Lokal anesteziklerin etki mekanizması aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Potasyum kanallarını aktive ederler"
+        },
+        {
+          "key": "B",
+          "text": "Voltaj kapılı sodyum kanallarını bloke ederler"
+        },
+        {
+          "key": "C",
+          "text": "Kalsiyum kanallarını açarlar"
+        },
+        {
+          "key": "D",
+          "text": "GABA reseptörlerini uyarırlar"
+        },
+        {
+          "key": "E",
+          "text": "Asetilkolin salgısını artırırlar"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Lokal anestezikler voltaj kapılı sodyum kanallarını bloke ederek sinir impulsunun iletimini engeller. Hücre içinden kanala bağlanarak inaktif durumda stabilize ederler."
+    },
+    {
+      "id": "q-015",
+      "number": 15,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Kemik rezorpsiyonunda osteoklastların oluşturduğu asidik ortamı sağlayan enzim/pompa sistemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Na+/K+ ATPaz"
+        },
+        {
+          "key": "B",
+          "text": "Ca2+ ATPaz"
+        },
+        {
+          "key": "C",
+          "text": "H+/K+ ATPaz (proton pompası)"
+        },
+        {
+          "key": "D",
+          "text": "Karbonik anhidraz ve H+ ATPaz (vakuoler tip)"
+        },
+        {
+          "key": "E",
+          "text": "Alkalin fosfataz"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Osteoklastlar ruffled border'dan vakuoler tip H+-ATPaz ile proton pompalayarak Howship lakünasında pH'ı 4-5'e düşürür. Karbonik anhidraz CO2+H2O'dan H+ ve HCO3- üretimini sağlar."
+    },
+    {
+      "id": "q-016",
+      "number": 16,
+      "section": "temel-bilimler",
+      "subject": "Fizyoloji",
+      "prompt": "Çiğneme kuvvetinin en fazla olduğu bölge ve yaklaşık değeri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kesici dişler, yaklaşık 25 kg"
+        },
+        {
+          "key": "B",
+          "text": "Kanin dişler, yaklaşık 40 kg"
+        },
+        {
+          "key": "C",
+          "text": "Premolar dişler, yaklaşık 55 kg"
+        },
+        {
+          "key": "D",
+          "text": "Birinci molar dişler, yaklaşık 70-90 kg"
+        },
+        {
+          "key": "E",
+          "text": "Üçüncü molar dişler, yaklaşık 100 kg"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Çiğneme kuvveti birinci molar bölgede en yüksektir ve yaklaşık 70-90 kg arasındadır. Anterior dişlerde bu değer daha düşüktür. Kuvvet, çiğneme kaslarının cross-sectional alanı ve kaldıraç kolu ile orantılıdır."
+    },
+    {
+      "id": "q-017",
+      "number": 17,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Mine kristallerinin temel yapısını oluşturan hidroksiapatit [Ca10(PO4)6(OH)2] formülüne göre, flor iyonlarının mine yapısına etkisi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ca2+ iyonlarının uzaklaşmasını sağlar"
+        },
+        {
+          "key": "B",
+          "text": "OH- yerine geçerek floroapatit oluşturur ve asit direncini artırır"
+        },
+        {
+          "key": "C",
+          "text": "PO43- grubunu inhibe eder"
+        },
+        {
+          "key": "D",
+          "text": "Kristal yapıyı tamamen bozar"
+        },
+        {
+          "key": "E",
+          "text": "Organik matriks sentezini artırır"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Flor, hidroksiapatitteki OH- iyonlarının yerine geçerek floroapatit oluşturur. Floroapatit, hidroksiapatite göre asit ataklarına karşı daha dirençlidir (kritik pH 4.5 vs 5.5)."
+    },
+    {
+      "id": "q-018",
+      "number": 18,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Kollajen sentezinde hidroksiprolin oluşumu için gerekli olan kofaktör aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin A"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin D"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin C (Askorbik asit)"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin K"
+        },
+        {
+          "key": "E",
+          "text": "Vitamin E"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Vitamin C, prolil hidroksilaz ve lizil hidroksilaz enzimlerinin kofaktörüdür. Bu enzimler kollajenin stabilizasyonu için gerekli olan hidroksiprolin ve hidroksilisin aminoasitlerini oluşturur. C vitamini eksikliği skorbüte yol açar."
+    },
+    {
+      "id": "q-019",
+      "number": 19,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Glikoliz sırasında oluşan pirüvatın laktat dehidrogenaz ile laktata dönüşümünde rejenere edilen koenzim aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "FADH2"
+        },
+        {
+          "key": "B",
+          "text": "NADH → NAD+ rejenerasyonu sağlanır"
+        },
+        {
+          "key": "C",
+          "text": "Asetil-KoA"
+        },
+        {
+          "key": "D",
+          "text": "GTP"
+        },
+        {
+          "key": "E",
+          "text": "Koenzim Q"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Anaerobik koşullarda pirüvat, laktat dehidrogenaz ile laktata dönüşürken NADH oksidasyonu ile NAD+ rejenere edilir. Bu, glikolizin devam edebilmesi için kritiktir, çünkü gliseraldehit-3-fosfat dehidrogenaz NAD+'ya ihtiyaç duyar."
+    },
+    {
+      "id": "q-020",
+      "number": 20,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Tükürükte bulunan ve antibakteriyel etki gösteren, hidrojen peroksit varlığında tiyosiyanat iyonlarını oksitleyen enzim aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lizozim"
+        },
+        {
+          "key": "B",
+          "text": "Laktoperoksidaz"
+        },
+        {
+          "key": "C",
+          "text": "Amilaz"
+        },
+        {
+          "key": "D",
+          "text": "Kollajenaz"
+        },
+        {
+          "key": "E",
+          "text": "Katalaz"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Laktoperoksidaz sistemi (laktoperoksidaz + H2O2 + SCN-), tiyosiyanat iyonlarını oksitleyerek hipotiyosiyanat (OSCN-) oluşturur. OSCN- bakterilerdeki sülfhidril gruplarını oksitleyerek enzim inhibisyonuna yol açar."
+    },
+    {
+      "id": "q-021",
+      "number": 21,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Kemik metabolizmasında RANK-RANKL-OPG sistemi ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "RANKL osteoblastlar tarafından üretilir ve osteoklast aktivasyonunu inhibe eder"
+        },
+        {
+          "key": "B",
+          "text": "OPG osteoklastlar tarafından salgılanır"
+        },
+        {
+          "key": "C",
+          "text": "RANK osteoklast öncül hücrelerinde bulunur ve RANKL bağlanması osteoklast farklılaşmasını uyarır"
+        },
+        {
+          "key": "D",
+          "text": "OPG kemik rezorpsiyonunu artırır"
+        },
+        {
+          "key": "E",
+          "text": "RANKL eksikliğinde osteoporoz gelişir"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "RANK reseptörü osteoklast prekürsör hücrelerinde bulunur. Osteoblastların ürettiği RANKL, RANK'a bağlanarak osteoklast farklılaşma ve aktivasyonunu uyarır. OPG ise RANKL'ye bağlanarak bu etkileşimi inhibe eden tuzak reseptördür."
+    },
+    {
+      "id": "q-022",
+      "number": 22,
+      "section": "temel-bilimler",
+      "subject": "Biyokimya",
+      "prompt": "Dental plak biyofilminde Streptococcus mutans'ın sukroz metabolizması sonucu ürettiği ve plak matriksinde yapışkanlık sağlayan hücre dışı polisakkarit aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dekstran (glukan)"
+        },
+        {
+          "key": "B",
+          "text": "Glikojen"
+        },
+        {
+          "key": "C",
+          "text": "Hiyalüronik asit"
+        },
+        {
+          "key": "D",
+          "text": "Kitin"
+        },
+        {
+          "key": "E",
+          "text": "Selüloz"
+        }
+      ],
+      "correctOption": "A",
+      "explanation": "S. mutans, glukoziltransferaz (GTF) enzimleri ile sukrozu parçalayarak suda çözünmeyen glukan (mutanlar, dekstran benzeri) üretir. Bu yapışkan polisakkaritler bakterilerin diş yüzeyine tutunmasını ve biyofilm oluşumunu sağlar."
+    },
+    {
+      "id": "q-023",
+      "number": 23,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Dental çürük oluşumunda en önemli virulan faktörü asidojenik ve asidürik özellik olan bakteri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Porphyromonas gingivalis"
+        },
+        {
+          "key": "B",
+          "text": "Aggregatibacter actinomycetemcomitans"
+        },
+        {
+          "key": "C",
+          "text": "Streptococcus mutans"
+        },
+        {
+          "key": "D",
+          "text": "Fusobacterium nucleatum"
+        },
+        {
+          "key": "E",
+          "text": "Treponema denticola"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "S. mutans dental çürüğün primer etiyolojik ajanıdır. Asidojenik (asit üreten), asidürik (asit ortamda yaşayabilen), sukrozdan hücre dışı polisakkarit (glukan) üreten ve yüzeylere güçlü adezyon gösteren temel patojendir."
+    },
+    {
+      "id": "q-024",
+      "number": 24,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Kronik periodontitis ile en güçlü ilişkisi olan ve 'kırmızı kompleks' bakterilerinden biri olan mikroorganizma aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Streptococcus sanguis"
+        },
+        {
+          "key": "B",
+          "text": "Actinomyces viscosus"
+        },
+        {
+          "key": "C",
+          "text": "Porphyromonas gingivalis"
+        },
+        {
+          "key": "D",
+          "text": "Veillonella parvula"
+        },
+        {
+          "key": "E",
+          "text": "Streptococcus mitis"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Socransky sınıflamasında kırmızı kompleks (P. gingivalis, T. denticola, T. forsythia) kronik periodontitis ile en güçlü ilişkiyi gösterir. P. gingivalis gingipailer, fimbria ve LPS gibi güçlü virülans faktörlerine sahiptir."
+    },
+    {
+      "id": "q-025",
+      "number": 25,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Oral kandidiyazis tedavisinde lokal olarak kullanılan ve ergosterol sentezini inhibe eden antifungal ajan aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nistatin"
+        },
+        {
+          "key": "B",
+          "text": "Klotrimazol"
+        },
+        {
+          "key": "C",
+          "text": "Amfoterisin B"
+        },
+        {
+          "key": "D",
+          "text": "Metronidazol"
+        },
+        {
+          "key": "E",
+          "text": "Asiklovir"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Klotrimazol, azol grubu antifungal olup lanosterolden ergosterol sentezinde görevli 14-alfa demetilaz enzimini inhibe eder. Nistatin ve amfoterisin B ise ergosterole doğrudan bağlanarak membran bütünlüğünü bozar (polien grubu)."
+    },
+    {
+      "id": "q-026",
+      "number": 26,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Herpetik gingivostomatit etkeni olan Herpes Simpleks Virus Tip 1 (HSV-1) ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Primer enfeksiyon genellikle çocukluk çağında görülür"
+        },
+        {
+          "key": "B",
+          "text": "Latent enfeksiyon trigeminal ganglionda kalır"
+        },
+        {
+          "key": "C",
+          "text": "Rekürren lezyonlar genellikle dudak vermilion sınırında (herpes labialis) görülür"
+        },
+        {
+          "key": "D",
+          "text": "RNA virüsüdür ve sitoplazmada replike olur"
+        },
+        {
+          "key": "E",
+          "text": "Stres, güneş ışığı ve immünsüpresyon reaktivasyonu tetikleyebilir"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "HSV-1 çift sarmallı DNA virüsüdür ve nükleusta replike olur (RNA virüsü değildir). Zarflı bir virüstür ve Herpesviridae ailesine aittir. Diğer seçeneklerin hepsi doğrudur."
+    },
+    {
+      "id": "q-027",
+      "number": 27,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Diş hekimliği pratiğinde en sık karşılaşılan mesleki enfeksiyon riski olan ve aşı ile önlenebilen hastalık aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "HIV"
+        },
+        {
+          "key": "B",
+          "text": "Hepatit C"
+        },
+        {
+          "key": "C",
+          "text": "Hepatit B"
+        },
+        {
+          "key": "D",
+          "text": "Tüberküloz"
+        },
+        {
+          "key": "E",
+          "text": "İnfluenza"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Hepatit B virüsü (HBV) diş hekimleri için en önemli mesleki enfeksiyon risklerinden biridir. Kan ve tükürükle bulaşabilir. Etkili bir aşısı mevcuttur ve tüm sağlık personeline rutin aşılama önerilir."
+    },
+    {
+      "id": "q-028",
+      "number": 28,
+      "section": "temel-bilimler",
+      "subject": "Mikrobiyoloji",
+      "prompt": "Otoklav ile sterilizasyonda standart koşullar (121°C, 1 atm basınç) altında minimum süre aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 dakika"
+        },
+        {
+          "key": "B",
+          "text": "10 dakika"
+        },
+        {
+          "key": "C",
+          "text": "15 dakika"
+        },
+        {
+          "key": "D",
+          "text": "30 dakika"
+        },
+        {
+          "key": "E",
+          "text": "60 dakika"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Yerçekimli (gravity displacement) otoklavda 121°C, 1 atm (15 psi) basınçta minimum 15 dakika uygulanmalıdır. Alternatif olarak 134°C'de 3-4 dakika da yeterli olabilir (prevakum otoklav)."
+    },
+    {
+      "id": "q-029",
+      "number": 29,
+      "section": "temel-bilimler",
+      "subject": "Patoloji",
+      "prompt": "Ameloblastoma ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Odontojenik tümörler arasında en sık görülen tümördür"
+        },
+        {
+          "key": "B",
+          "text": "En sık mandibula posterior bölgede görülür"
+        },
+        {
+          "key": "C",
+          "text": "Histopatolojik olarak foliküler ve pleksiform tipleri en yaygındır"
+        },
+        {
+          "key": "D",
+          "text": "Benign tümördür ancak lokal agresif davranış gösterir"
+        },
+        {
+          "key": "E",
+          "text": "Radyografide genellikle radyoopak görünüm verir"
+        }
+      ],
+      "correctOption": "E",
+      "explanation": "Ameloblastoma radyografide radyolüsent görünüm verir; multiloküler (sabun köpüğü) veya uniloküler olabilir. Radyoopak değildir. Diğer ifadelerin tümü doğrudur."
+    },
+    {
+      "id": "q-030",
+      "number": 30,
+      "section": "temel-bilimler",
+      "subject": "Patoloji",
+      "prompt": "Oral lökoplaki ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Histopatolojik tanıya gerek yoktur"
+        },
+        {
+          "key": "B",
+          "text": "Tüm lökoplakiler displazi içerir"
+        },
+        {
+          "key": "C",
+          "text": "Ağız tabanı ve dil ventral yüzeyi lökoplakilerinde malign dönüşüm riski daha yüksektir"
+        },
+        {
+          "key": "D",
+          "text": "Klinik olarak kandida enfeksiyonundan kolayca ayırt edilir"
+        },
+        {
+          "key": "E",
+          "text": "Tedavide gözlem yeterlidir, biyopsiye gerek yoktur"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Ağız tabanı ve dil ventral yüzeyindeki lökoplakiler en yüksek malign dönüşüm riskine sahiptir (%30-40). Lökoplaki klinik bir tanımdır ve mutlaka biyopsi yapılmalıdır. Tüm lökoplakiler displazi içermez."
+    },
+    {
+      "id": "q-031",
+      "number": 31,
+      "section": "temel-bilimler",
+      "subject": "Patoloji",
+      "prompt": "Sjögren sendromunun major tükürük bezlerindeki histopatolojik bulgusu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Granülomatöz enflamasyon"
+        },
+        {
+          "key": "B",
+          "text": "Fokal lenfositik sialadenit (focus score ≥1)"
+        },
+        {
+          "key": "C",
+          "text": "Nekrotizan vaskülit"
+        },
+        {
+          "key": "D",
+          "text": "Amiloid birikimi"
+        },
+        {
+          "key": "E",
+          "text": "Giant cell oluşumu"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Sjögren sendromunda minor tükürük bezi biyopsisinde fokal lenfositik sialadenit görülür. Focus score (4mm2 alanda ≥50 lenfosit içeren odak sayısı) ≥1 olması tanı kriteridir. Lenfositler çoğunlukla CD4+ T hücrelerdir."
+    },
+    {
+      "id": "q-032",
+      "number": 32,
+      "section": "temel-bilimler",
+      "subject": "Patoloji",
+      "prompt": "Periapical granülom (kronik periapikal lezyon) histopatolojik olarak aşağıdakilerden hangisi ile karakterizedir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nötrofil infiltrasyonu ve apse formasyonu"
+        },
+        {
+          "key": "B",
+          "text": "Granülasyon dokusu, kronik enflamatuar hücreler ve fibröz kapsül"
+        },
+        {
+          "key": "C",
+          "text": "Epitelyal hücre proliferasyonu ve keratinizasyon"
+        },
+        {
+          "key": "D",
+          "text": "Dev hücre oluşumu ve kazeöz nekroz"
+        },
+        {
+          "key": "E",
+          "text": "Hyalinize bağ dokusu ve kalsifikasyon"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Periapical granülom, granülasyon dokusu (kapiller proliferasyonu, fibroblastlar), kronik enflamatuar hücre infiltrasyonu (lenfositler, plazma hücreleri, makrofajlar) ve çevreleyen fibröz kapsül ile karakterizedir."
+    },
+    {
+      "id": "q-033",
+      "number": 33,
+      "section": "temel-bilimler",
+      "subject": "Farmakoloji",
+      "prompt": "Aşağıdaki lokal anesteziklerden hangisi ester grubuna aittir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lidokain"
+        },
+        {
+          "key": "B",
+          "text": "Mepivakain"
+        },
+        {
+          "key": "C",
+          "text": "Artikain"
+        },
+        {
+          "key": "D",
+          "text": "Prokain"
+        },
+        {
+          "key": "E",
+          "text": "Bupivakain"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Prokain (Novokain) ester grubu lokal anesteziktir. Ester grubu (prokain, benzokain, tetrakain) plazma kolinesterazı ile hızla metabolize edilir. Amid grubu (lidokain, artikain, mepivakain, bupivakain) ise karaciğerde metabolize edilir."
+    },
+    {
+      "id": "q-034",
+      "number": 34,
+      "section": "temel-bilimler",
+      "subject": "Farmakoloji",
+      "prompt": "Warfarin kullanan bir hastada diş çekimi öncesi dikkat edilmesi gereken parametre ve eşik değeri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trombosit sayısı > 50.000/mm3"
+        },
+        {
+          "key": "B",
+          "text": "aPTT < 40 saniye"
+        },
+        {
+          "key": "C",
+          "text": "INR < 3.5 (ideal olarak 2-3 terapötik aralıkta)"
+        },
+        {
+          "key": "D",
+          "text": "Fibrinojen > 200 mg/dL"
+        },
+        {
+          "key": "E",
+          "text": "Kanama zamanı < 3 dakika"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Warfarin ekstrinsik yolu inhibe eder ve INR ile monitörize edilir. Basit diş çekimlerinde INR < 3.5 ise genellikle ilaç kesilmeden işlem yapılabilir. Lokal hemostatik önlemler (sütür, jelatin sünger, traneksamik asit gargarası) alınmalıdır."
+    },
+    {
+      "id": "q-035",
+      "number": 35,
+      "section": "temel-bilimler",
+      "subject": "Farmakoloji",
+      "prompt": "Aşağıdaki antibiyotiklerden hangisi penisilin alerjisi olan hastalarda dental enfeksiyonlarda ilk tercih olarak önerilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amoksisilin"
+        },
+        {
+          "key": "B",
+          "text": "Ampisilin"
+        },
+        {
+          "key": "C",
+          "text": "Klindamisin"
+        },
+        {
+          "key": "D",
+          "text": "Sefazolin"
+        },
+        {
+          "key": "E",
+          "text": "Amoksisilin-klavulanik asit"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Penisilin alerjisi olan hastalarda klindamisin (600 mg PO) dental enfeksiyonlarda ve enfektif endokardit profilaksisinde ilk alternatiftir. Sefalosporinler penisilinle çapraz alerji riski nedeniyle (IgE aracılı tip I reaksiyonda) dikkatli kullanılmalıdır."
+    },
+    {
+      "id": "q-036",
+      "number": 36,
+      "section": "temel-bilimler",
+      "subject": "Farmakoloji",
+      "prompt": "Aşağıdakilerden hangisi lokal anesteziklere eklenen vazokonstriktör (epinefrin) kullanımının kontrendike olduğu durumlardan biridir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kontrolsüz hipertansiyon"
+        },
+        {
+          "key": "B",
+          "text": "Hafif astım"
+        },
+        {
+          "key": "C",
+          "text": "Kontrollü tip 2 diyabet"
+        },
+        {
+          "key": "D",
+          "text": "Kronik böbrek yetmezliği (diyaliz almayan)"
+        },
+        {
+          "key": "E",
+          "text": "Hafif karaciğer fonksiyon bozukluğu"
+        }
+      ],
+      "correctOption": "A",
+      "explanation": "Kontrolsüz hipertansiyon (>180/110 mmHg), kontrolsüz hipertiroidizm, feokromositoma ve non-selektif beta bloker kullanan hastalar epinefrin kullanımında yüksek riskli gruplardır. Kontrollü sistemik hastalıklarda sınırlı miktarda kullanılabilir."
+    },
+    {
+      "id": "q-037",
+      "number": 37,
+      "section": "temel-bilimler",
+      "subject": "Tıbbi Biyoloji ve Genetik",
+      "prompt": "Dentinogenezis imperfekta'nın en sık görülen tipi olan Tip II'nin kalıtım paterni aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Otozomal resesif"
+        },
+        {
+          "key": "B",
+          "text": "Otozomal dominant"
+        },
+        {
+          "key": "C",
+          "text": "X'e bağlı resesif"
+        },
+        {
+          "key": "D",
+          "text": "X'e bağlı dominant"
+        },
+        {
+          "key": "E",
+          "text": "Mitokondriyal kalıtım"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Dentinogenezis imperfekta Tip II (Shields sınıflaması) otozomal dominant kalıtım gösterir. DSPP (dentin sialofosfoprotein) genindeki mutasyonlardan kaynaklanır. Dişler amber-opalesan renkte olup mine kolayca dentinden ayrılır."
+    },
+    {
+      "id": "q-038",
+      "number": 38,
+      "section": "temel-bilimler",
+      "subject": "Tıbbi Biyoloji ve Genetik",
+      "prompt": "Amelogenezis imperfekta'nın hipoplastik tipinde temel patoloji aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mine matriksinin mineralizasyonunda bozukluk"
+        },
+        {
+          "key": "B",
+          "text": "Mine matriksinin olgunlaşmasında (maturasyonunda) yetersizlik"
+        },
+        {
+          "key": "C",
+          "text": "Mine matriksinin yetersiz miktarda salgılanması"
+        },
+        {
+          "key": "D",
+          "text": "Dentin matriksinin bozukluğu"
+        },
+        {
+          "key": "E",
+          "text": "Sement oluşumunda anomali"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Hipoplastik tip amelogenezis imperfekta'da ameloblastlar yetersiz miktarda mine matriksi salgılar. Mine normalden ince ama mineralizasyonu normaldir. Hipokalsifiye tipte ise mine kalınlığı normal ancak mineralizasyon bozuktur."
+    },
+    {
+      "id": "q-039",
+      "number": 39,
+      "section": "temel-bilimler",
+      "subject": "Tıbbi Biyoloji ve Genetik",
+      "prompt": "Turner sendromu (45,X) olan hastada aşağıdaki dental bulgulardan hangisi en sık beklenir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Supernumerary dişler"
+        },
+        {
+          "key": "B",
+          "text": "Makrodonti"
+        },
+        {
+          "key": "C",
+          "text": "Taurodontizm"
+        },
+        {
+          "key": "D",
+          "text": "Anodontia"
+        },
+        {
+          "key": "E",
+          "text": "Amelogenezis imperfekta"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Turner sendromlu hastalarda taurodontizm (uzun pulpa odası, apikal yerleşimli furkasyon) sık görülür. Ayrıca kısa kökler, ince mine ve erken sürmeden söz edilebilir. X kromozomu monozomisi dişlerin morfolojisini etkiler."
+    },
+    {
+      "id": "q-040",
+      "number": 40,
+      "section": "temel-bilimler",
+      "subject": "Tıbbi Biyoloji ve Genetik",
+      "prompt": "Bir genin ekspresyonunun, ilgili allelin anneden mi yoksa babadan mı kalıtıldığına bağlı olarak farklılık göstermesi durumuna ne ad verilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penetrans değişkenliği"
+        },
+        {
+          "key": "B",
+          "text": "Genomik imprinting"
+        },
+        {
+          "key": "C",
+          "text": "Pleiyotropi"
+        },
+        {
+          "key": "D",
+          "text": "Epistazi"
+        },
+        {
+          "key": "E",
+          "text": "Anticipasyon"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Genomik imprinting (genomik baskılama), bir allelin parental orijinine göre epigenetik modifikasyonlarla (DNA metilasyonu) susturulmasıdır. Prader-Willi ve Angelman sendromları bu mekanizmanın klinik örnekleridir."
+    },
+    {
+      "id": "q-041",
+      "number": 41,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Sınıf II kompozit restorasyonda matris bandı ve kama uygulamasının birincil amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pulpa koruması sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Polimerizasyon büzülmesini azaltmak"
+        },
+        {
+          "key": "C",
+          "text": "Uygun proksimal kontakt ve kontur elde etmek"
+        },
+        {
+          "key": "D",
+          "text": "Adeziv bağlanmayı güçlendirmek"
+        },
+        {
+          "key": "E",
+          "text": "Kavite dezenfeksiyonu yapmak"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Matris bandı ve kama, Sınıf II restorasyonlarda proksimal duvarın şekillendirilmesi, uygun kontur ve kontakt noktasının oluşturulması ve gingival sızıntının önlenmesi için kullanılır."
+    },
+    {
+      "id": "q-042",
+      "number": 42,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Kompozit rezinlerin polimerizasyon büzülmesini azaltmak için uygulanan 'incremental (tabakalama) tekniği'nin temel prensibi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha fazla ışık uygulayarak polimerizasyonu hızlandırmak"
+        },
+        {
+          "key": "B",
+          "text": "C-faktörünü azaltarak büzülme stresini minimize etmek"
+        },
+        {
+          "key": "C",
+          "text": "Bonding ajanın penetrasyonunu artırmak"
+        },
+        {
+          "key": "D",
+          "text": "Mine prizması yönlenmesini değiştirmek"
+        },
+        {
+          "key": "E",
+          "text": "Termal genleşme katsayısını düşürmek"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "C-faktörü (yapışan serbest yüzey oranı) büzülme stresinin temel belirleyicisidir. Tabakalama tekniği ile 2 mm'lik oblik tabakalar halinde uygulama, serbest yüzey alanını artırarak C-faktörünü düşürür ve büzülme stresini azaltır."
+    },
+    {
+      "id": "q-043",
+      "number": 43,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Total-etch (etch-and-rinse) adeziv sistemlerde mine yüzeyine %30-40 fosforik asit uygulanmasının süresi yaklaşık ne kadar olmalıdır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 saniye"
+        },
+        {
+          "key": "B",
+          "text": "15 saniye"
+        },
+        {
+          "key": "C",
+          "text": "30 saniye"
+        },
+        {
+          "key": "D",
+          "text": "60 saniye"
+        },
+        {
+          "key": "E",
+          "text": "120 saniye"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Mine yüzeyine %30-40 fosforik asit 15 saniye (bazı kaynaklara göre 15-30 saniye) uygulanır. Dentine ise 15 saniye yeterlidir. Uzun süre asit uygulaması aşırı demineralizasyona ve adeziv bağlanmanın bozulmasına yol açabilir."
+    },
+    {
+      "id": "q-044",
+      "number": 44,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Cam iyonomer simanın (CIS) diş dokularına bağlanma mekanizması aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mikromekanik bağlanma (retantif undercut)"
+        },
+        {
+          "key": "B",
+          "text": "Van der Waals kuvvetleri"
+        },
+        {
+          "key": "C",
+          "text": "Kimyasal (iyon değişimi) ve mikromekanik bağlanma"
+        },
+        {
+          "key": "D",
+          "text": "Işıkla aktive olan radikal polimerizasyon"
+        },
+        {
+          "key": "E",
+          "text": "Sadece fiziksel retansiyon"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "CIS, poliakrilat zincirlerindeki karboksil gruplarının hidroksiapatitteki Ca2+ iyonları ile iyon değişimi (kimyasal bağ) ve ayrıca kollajen ağına mikromekanik penetrasyon yoluyla diş dokularına bağlanır. Bu dual bağlanma mekanizması CIS'in önemli avantajlarındandır."
+    },
+    {
+      "id": "q-045",
+      "number": 45,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Direkt pulpa kuafajı uygulamasında altın standart olarak kabul edilen materyal aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Çinko oksit öjenol"
+        },
+        {
+          "key": "B",
+          "text": "Cam iyonomer siman"
+        },
+        {
+          "key": "C",
+          "text": "Kalsiyum hidroksit"
+        },
+        {
+          "key": "D",
+          "text": "Mineral trioksit agregat (MTA)"
+        },
+        {
+          "key": "E",
+          "text": "Formokrezol"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "MTA, yüksek biyouyumluluk, alkalen pH, sertleşme sırasında nem toleransı ve reparatif dentin köprüsü oluşumunu güçlü şekilde uyarması nedeniyle günümüzde direkt pulpa kuafajında altın standart kabul edilmektedir. Ca(OH)2 klasik seçenek olmakla birlikte, MTA daha öngörülebilir sonuçlar verir."
+    },
+    {
+      "id": "q-046",
+      "number": 46,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Posterior kompozit restorasyonlarda kullanılan 'bulk-fill' kompozitlerin geleneksel kompozitlerden temel farkı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha yüksek doldurucu oranına sahiptir"
+        },
+        {
+          "key": "B",
+          "text": "4-5 mm kalınlıkta tek tabaka halinde polimerize edilebilir"
+        },
+        {
+          "key": "C",
+          "text": "Adeziv uygulamaya gerek yoktur"
+        },
+        {
+          "key": "D",
+          "text": "Sadece anterior dişlerde kullanılır"
+        },
+        {
+          "key": "E",
+          "text": "Polimerizasyon büzülmesi sıfırdır"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Bulk-fill kompozitler, yüksek translusensi, modifiye fotobaşlatıcı sistemler ve düşük polimerizasyon büzülme stresi sayesinde 4-5 mm kalınlıkta tek tabaka uygulamaya olanak tanır. Geleneksel kompozitler maksimum 2 mm tabakayla uygulanmalıdır."
+    },
+    {
+      "id": "q-047",
+      "number": 47,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Diş beyazlatmada (bleaching) kullanılan karbamid peroksitin aktif parçalanma ürünleri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sodyum hipoklorit ve klorheksidin"
+        },
+        {
+          "key": "B",
+          "text": "Hidrojen peroksit ve üre"
+        },
+        {
+          "key": "C",
+          "text": "Fosforik asit ve kalsiyum"
+        },
+        {
+          "key": "D",
+          "text": "Oksalik asit ve potasyum nitrat"
+        },
+        {
+          "key": "E",
+          "text": "Sülfürik asit ve amonyak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "%10 karbamid peroksit, yaklaşık %3.5 hidrojen peroksit ve %6.5 üreye parçalanır. Aktif beyazlatıcı ajan olan H2O2, serbest radikaller oluşturarak organik kromojenleri oksidatif olarak parçalar."
+    },
+    {
+      "id": "q-048",
+      "number": 48,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Posterior dişlerde indirekt restorasyon (inley/onley) endikasyonu için genellikle kabul edilen kavite genişliği eşiği aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İnterkuspal mesafenin 1/4'ünden fazlası"
+        },
+        {
+          "key": "B",
+          "text": "İnterkuspal mesafenin 1/3'ünden fazlası"
+        },
+        {
+          "key": "C",
+          "text": "İnterkuspal mesafenin 1/2'sinden fazlası"
+        },
+        {
+          "key": "D",
+          "text": "İnterkuspal mesafenin 2/3'ünden fazlası"
+        },
+        {
+          "key": "E",
+          "text": "Kavite genişliğinin sınırı yoktur, her durumda direkt restorasyon yapılabilir"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "İstmus genişliği interkuspal mesafenin yarısından fazla olduğunda, direkt restorasyonlar yeterli kırılma direnci sağlayamayabilir. Bu durumda inley/onley gibi indirekt restorasyonlar tercih edilir."
+    },
+    {
+      "id": "q-049",
+      "number": 49,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Self-etch adeziv sistemlerin total-etch sistemlere göre en belirgin avantajı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mine bağlanma kuvveti daha yüksektir"
+        },
+        {
+          "key": "B",
+          "text": "Post-operatif hassasiyet riski daha düşüktür"
+        },
+        {
+          "key": "C",
+          "text": "Polimerizasyon büzülmesini tamamen önler"
+        },
+        {
+          "key": "D",
+          "text": "Tüm kavite tiplerinde mutlak üstünlük sağlar"
+        },
+        {
+          "key": "E",
+          "text": "Uygulama süresi daha uzundur"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Self-etch sistemler dentini aşırı demineralize etmez ve smear tabakasını tamamen kaldırmaz; bunun yerine modifiye ederek altındaki dentine infiltre olur. Bu, kollajen ağın korunmasını sağlayarak post-operatif hassasiyet riskini azaltır."
+    },
+    {
+      "id": "q-050",
+      "number": 50,
+      "section": "klinik-bilimler",
+      "subject": "Restoratif Diş Tedavisi",
+      "prompt": "Amalgam restorasyonlarda sürünme (creep) değerinin yüksek olmasının klinik önemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Restorasyonun renginin koyulaşmasına neden olur"
+        },
+        {
+          "key": "B",
+          "text": "Marjinal kırılma ve sekonder çürük riskini artırır"
+        },
+        {
+          "key": "C",
+          "text": "Retansiyon kaybına yol açar"
+        },
+        {
+          "key": "D",
+          "text": "Termal iletkenliği artırır"
+        },
+        {
+          "key": "E",
+          "text": "Galvanik korozyonu azaltır"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Yüksek sürünme değeri olan amalgam (özellikle düşük bakır içerikli) okluzal kuvvetler altında marjinal taşma (ditching) gösterir. Bu durum marjinal bozulmaya, plak birikimine ve sekonder çürük gelişimine zemin hazırlar."
+    },
+    {
+      "id": "q-051",
+      "number": 51,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Sabit protez preparasyonunda çift kordon (double-cord) retraksiyon tekniğinde ince kordonun görevi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kanama kontrolü sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Ölçü alınırken sulkusu açık tutmak"
+        },
+        {
+          "key": "C",
+          "text": "Sulkus tabanına yerleşerek doku deplasmanı sağlamak ve ölçü sırasında yerinde kalmak"
+        },
+        {
+          "key": "D",
+          "text": "Astringent madde taşımak"
+        },
+        {
+          "key": "E",
+          "text": "Geçici restorasyonu sabitlemek"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Çift kordon tekniğinde ince (alt) kordon sulkus tabanına yerleştirilerek vertikal doku deplasmanı sağlar ve ölçü alma sırasında yerinde kalır. Kalın (üst) kordon lateral deplasmanı sağlar ve ölçü öncesi çıkarılır."
+    },
+    {
+      "id": "q-052",
+      "number": 52,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Hareketli bölümlü protezlerde Kennedy Sınıf I aşağıdaki durumlardan hangisini tanımlar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tek taraflı posterior serbest sonlanan bölge"
+        },
+        {
+          "key": "B",
+          "text": "Bilateral posterior serbest sonlanan bölge"
+        },
+        {
+          "key": "C",
+          "text": "Anterior dişsiz bölge (posterior dişlerle sınırlı)"
+        },
+        {
+          "key": "D",
+          "text": "Posterior dişlerle sınırlı tek taraflı dişsiz bölge"
+        },
+        {
+          "key": "E",
+          "text": "Anterior ve posterior karışık dişsiz bölgeler"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Kennedy Sınıf I: Bilateral posterior serbest sonlanan (distal extension) dişsiz bölge. Sınıf II: Unilateral posterior serbest sonlanan. Sınıf III: Posterior dişlerle sınırlı unilateral. Sınıf IV: Bilateral anterior bölge."
+    },
+    {
+      "id": "q-053",
+      "number": 53,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Tam protezlerde post-dam (posterior palatal seal) alanının amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Çiğneme kuvvetini artırmak"
+        },
+        {
+          "key": "B",
+          "text": "Protezin vertikal boyutunu belirlemek"
+        },
+        {
+          "key": "C",
+          "text": "Posterior kenar kapatıcılığı sağlayarak retansiyonu artırmak"
+        },
+        {
+          "key": "D",
+          "text": "Fonasyonu düzeltmek"
+        },
+        {
+          "key": "E",
+          "text": "Kaide adaptasyonunu ölçmek"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Post-dam, üst tam protezin posterior sınırında oluşturulan hafif kompresyon bölgesidir. Sert ve yumuşak damak birleşiminde posterior palatal seal sağlayarak hava girişini önler ve protezin vakum etkisiyle retansiyonunu artırır."
+    },
+    {
+      "id": "q-054",
+      "number": 54,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Metal-seramik (PFM) restorasyonlarda opak porselenin temel işlevi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Metal yüzeyin pürüzlülüğünü artırmak"
+        },
+        {
+          "key": "B",
+          "text": "Metal altyapının rengini maskelemek ve metal-seramik bağlantı sağlamak"
+        },
+        {
+          "key": "C",
+          "text": "Seramik tabakasının kırılma direncini artırmak"
+        },
+        {
+          "key": "D",
+          "text": "Marjinal adaptasyonu iyileştirmek"
+        },
+        {
+          "key": "E",
+          "text": "Termal genleşme farkını dengelemek"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Opak porselen iki temel işlev görür: (1) Metal altyapının koyu rengini maskeleyerek doğal diş rengi elde etmeyi sağlar, (2) Metal oksit tabakası ile kimyasal bağ kurarak metal-seramik bağlantısını güçlendirir."
+    },
+    {
+      "id": "q-055",
+      "number": 55,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "İmplant üstü protezlerde osseointegrasyon kavramını ilk tanımlayan ve titanyum implantların kullanımını başlatan bilim insanı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Leonard Linkow"
+        },
+        {
+          "key": "B",
+          "text": "Per-Ingvar Brånemark"
+        },
+        {
+          "key": "C",
+          "text": "Andre Schroeder"
+        },
+        {
+          "key": "D",
+          "text": "Stefano Tramonte"
+        },
+        {
+          "key": "E",
+          "text": "Gustav Dahl"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Per-Ingvar Brånemark, 1960'lı yıllarda tavşan tibiası deneylerinde titanyumun kemikle doğrudan bütünleştiğini keşfetmiş ve 'osseointegrasyon' kavramını tanımlamıştır. Bu keşif modern dental implantolojinin temelini oluşturur."
+    },
+    {
+      "id": "q-056",
+      "number": 56,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Sabit protez preparasyonunda taper açısının (konverjan açı) ideal değeri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toplam konverjans açısı 2-5 derece"
+        },
+        {
+          "key": "B",
+          "text": "Toplam konverjans açısı 6-12 derece"
+        },
+        {
+          "key": "C",
+          "text": "Toplam konverjans açısı 15-20 derece"
+        },
+        {
+          "key": "D",
+          "text": "Toplam konverjans açısı 25-30 derece"
+        },
+        {
+          "key": "E",
+          "text": "Paralel duvarlar (0 derece)"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Sabit protez preparasyonlarında ideal toplam konverjans açısı (Total Occlusal Convergence - TOC) 6-12 derecedir. Bu açı yeterli retansiyon ve direnç formu sağlarken, restorasyon oturma yolunu da mümkün kılar."
+    },
+    {
+      "id": "q-057",
+      "number": 57,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "CAD/CAM sistemlerle üretilen monolitik zirkonya restorasyonların geleneksel tabakalı zirkonya restorasyonlara göre en önemli avantajı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha iyi estetik sonuç verir"
+        },
+        {
+          "key": "B",
+          "text": "Porselen chipping (kırılma) riski yoktur"
+        },
+        {
+          "key": "C",
+          "text": "Daha az diş preparasyonu gerektirir"
+        },
+        {
+          "key": "D",
+          "text": "Simantasyon daha kolaydır"
+        },
+        {
+          "key": "E",
+          "text": "Renk uyumu daha iyidir"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Monolitik zirkonya restorasyonlarda veneering porseleni kullanılmadığı için veneer porselenin kırılması (chipping) sorunu ortadan kalkar. Tabakalı zirkonya restorasyonlarda chipping en sık görülen komplikasyonlardan biridir."
+    },
+    {
+      "id": "q-058",
+      "number": 58,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Oklüzyonda çalışan taraf (working side) hareketinde yalnızca kanin dişlerin temas etmesi ile posterior dişlerin ayrılmasını sağlayan oklüzyon şekli aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bilateral balansı oklüzyon"
+        },
+        {
+          "key": "B",
+          "text": "Grup fonksiyonu (unilateral balansı oklüzyon)"
+        },
+        {
+          "key": "C",
+          "text": "Kanin koruma (kanin rehberliği)"
+        },
+        {
+          "key": "D",
+          "text": "Linguallenmiş oklüzyon"
+        },
+        {
+          "key": "E",
+          "text": "Monoplan oklüzyon"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Kanin koruma oklüzyonunda lateral harekette yalnızca çalışan taraftaki kanin dişler temas eder ve posterior dişler disklüze olur. Bu, posterior dişlere gelen lateral kuvvetleri elimine ederek periodontal destek korur."
+    },
+    {
+      "id": "q-059",
+      "number": 59,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Overdenture tedavisinde doğal dişler üzerine yerleştirilen dome-shaped (kubbe şekilli) preparasyonun amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estetik görünümü artırmak"
+        },
+        {
+          "key": "B",
+          "text": "Alveoler kemiğin korunmasını sağlamak (propriyosepsiyon ve kemik stimülasyonu)"
+        },
+        {
+          "key": "C",
+          "text": "Protezin vertikal boyutunu artırmak"
+        },
+        {
+          "key": "D",
+          "text": "Tutucu eleman yerleştirmek"
+        },
+        {
+          "key": "E",
+          "text": "Okluzal kuvvetleri dengelemek"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Overdenture'da doğal diş köklerinin korunması, propriyoseptif duyunun devam etmesini, periodontal ligament aracılığıyla alveol kemiğine fizyolojik stimülasyonun sürmesini ve böylece kemik rezorpsiyonunun azalmasını sağlar."
+    },
+    {
+      "id": "q-060",
+      "number": 60,
+      "section": "klinik-bilimler",
+      "subject": "Protetik Diş Tedavisi",
+      "prompt": "Seramik laminat veneer restorasyonlarda preparasyonun tercihen mine sınırları içinde kalmasının en önemli nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha hızlı simantasyon yapılabilmesi"
+        },
+        {
+          "key": "B",
+          "text": "Mine asit uygulamasına daha iyi yanıt vererek üstün adeziv bağlanma sağlaması"
+        },
+        {
+          "key": "C",
+          "text": "Seramiğin renginin mine üzerinde daha iyi görünmesi"
+        },
+        {
+          "key": "D",
+          "text": "Dentin hassasiyetini artırması"
+        },
+        {
+          "key": "E",
+          "text": "Preparasyon süresini kısaltması"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Mine, asit uygulamasıyla mikroporöz bir yüzey oluşturarak rezin simanla güçlü ve güvenilir adeziv bağlanma sağlar. Dentine kıyasla mine bağlanması daha öngörülebilir ve dayanıklıdır; bu da laminat veneer restorasyonların uzun ömürlü olmasının temelini oluşturur."
+    },
+    {
+      "id": "q-061",
+      "number": 61,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Alt yirmi yaş dişi (3. molar) çekimi sırasında en sık yaralanan sinir aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nervus buccalis"
+        },
+        {
+          "key": "B",
+          "text": "Nervus lingualis"
+        },
+        {
+          "key": "C",
+          "text": "Nervus alveolaris inferior"
+        },
+        {
+          "key": "D",
+          "text": "Nervus mylohyoideus"
+        },
+        {
+          "key": "E",
+          "text": "Nervus mentalis"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Alt 3. molar cerrahisinde n. lingualis en sık yaralanan sinirdir çünkü retromolar bölgede lingual kortikal kemiğe çok yakın seyreder (bazen kemik üzerinde). N. alveolaris inferior ikinci sıklıkta hasar görebilir."
+    },
+    {
+      "id": "q-062",
+      "number": 62,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Le Fort I kırığında kırık hattının seyri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nasofrontal sütür hattından zigomatik arkusa kadar uzanır"
+        },
+        {
+          "key": "B",
+          "text": "Apertura piriformis - pterygoid prosesler arasında horizontal seyreder"
+        },
+        {
+          "key": "C",
+          "text": "Orbita tabanından geçerek maksillayı ikiye ayırır"
+        },
+        {
+          "key": "D",
+          "text": "Zigomatik ark ve frontal kemik arasında uzanır"
+        },
+        {
+          "key": "E",
+          "text": "Mandibula angulus bölgesinde uzanır"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Le Fort I (Guérin kırığı): Kırık hattı apertura piriformis'ten başlayıp lateral maksilla duvarı boyunca horizontal ilerleyerek pterygoid laminalara ulaşır. Maksillanın yüz iskeletinden tamamen ayrılmasına yol açar (floating maxilla)."
+    },
+    {
+      "id": "q-063",
+      "number": 63,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Alveolar osteitis (dry socket) ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "En sık mandibular 3. molar çekimi sonrası görülür"
+        },
+        {
+          "key": "B",
+          "text": "Çekim sonrası 2-4. günlerde şiddetli ağrı ile başlar"
+        },
+        {
+          "key": "C",
+          "text": "Soket içinde pıhtı kaybı ve açığa çıkmış kemik görülür"
+        },
+        {
+          "key": "D",
+          "text": "Tedavide küretaj ile kanama oluşturup yeni pıhtı oluşumu sağlanmalıdır"
+        },
+        {
+          "key": "E",
+          "text": "Sigara kullanımı risk faktörüdür"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Alveoler osteit tedavisinde küretaj yapılmamalıdır çünkü bu işlem ağrıyı artırır ve iyileşmeyi geciktirir. Tedavide soket nazikçe irrigasyonla temizlenir ve öjenollü veya alvogyl gibi pansumanlar yerleştirilir. Analjezik tedavi eklenir."
+    },
+    {
+      "id": "q-064",
+      "number": 64,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Bifosfonat kullanan hastalarda dental cerrahi işlemler öncesi dikkat edilmesi gereken en önemli komplikasyon aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trismus"
+        },
+        {
+          "key": "B",
+          "text": "Aşırı kanama"
+        },
+        {
+          "key": "C",
+          "text": "Çene kemiği osteonekrozu (MRONJ)"
+        },
+        {
+          "key": "D",
+          "text": "Alveolar osteitis"
+        },
+        {
+          "key": "E",
+          "text": "Temporomandibular eklem ankilozu"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Bifosfonatlar (özellikle IV zoledronat) kemik turn-over'ını baskılayarak çene kemiği osteonekrozu (MRONJ - Medication-Related Osteonecrosis of the Jaw) riskini artırır. İnvaziv dental işlemlerden kaçınılmalı veya multidisipliner yaklaşım izlenmelidir."
+    },
+    {
+      "id": "q-065",
+      "number": 65,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Mandibula angulus kırıklarının tedavisinde kullanılan Champy'nin ideal osteosentez hattı aşağıdaki bölgelerden hangisine yerleştirilir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alt border boyunca"
+        },
+        {
+          "key": "B",
+          "text": "Angulus'un dış oblik hat boyunca (superior border)"
+        },
+        {
+          "key": "C",
+          "text": "Mandibula ramusu ortasında"
+        },
+        {
+          "key": "D",
+          "text": "Simfiz bölgesinde"
+        },
+        {
+          "key": "E",
+          "text": "Kondil boynu etrafında"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Champy, angulus kırıklarında ideal fiksasyon hattının dış oblik hat boyunca (superior border) olduğunu göstermiştir. Bu bölge gerilim bandına karşılık gelir ve tek bir miniplak ile yeterli stabilizasyon sağlanır."
+    },
+    {
+      "id": "q-066",
+      "number": 66,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Ranula aşağıdaki yapıların hangisinden kaynaklanan bir retansiyon veya ekstravazcasyon fenomenidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Glandula parotis"
+        },
+        {
+          "key": "B",
+          "text": "Glandula submandibularis"
+        },
+        {
+          "key": "C",
+          "text": "Glandula sublingualis"
+        },
+        {
+          "key": "D",
+          "text": "Minör tükürük bezleri (labial)"
+        },
+        {
+          "key": "E",
+          "text": "Glandula palatina"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Ranula, glandula sublingualis veya onun kanallarından kaynaklanan mukus ekstravasasyon/retansiyon kistidir. Ağız tabanında mavi-şeffaf, şiş bir lezyon olarak görülür. Plunging ranula mylohyoid kasını aşarak boyuna uzanır."
+    },
+    {
+      "id": "q-067",
+      "number": 67,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Oroantral fistül gelişen bir hastada sinüsün enfekte olup olmadığını değerlendirmek için ilk yapılması gereken tanı yöntemi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Manyetik rezonans görüntüleme (MRG)"
+        },
+        {
+          "key": "B",
+          "text": "Waters (oksipitomental) grafisi veya CBCT"
+        },
+        {
+          "key": "C",
+          "text": "Pozitron emisyon tomografi (PET)"
+        },
+        {
+          "key": "D",
+          "text": "Ultrasonografi"
+        },
+        {
+          "key": "E",
+          "text": "Sintigrafi"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Oroantral fistülde sinüs durumunu değerlendirmek için Waters grafisi (sinüs opasifikasyonu, hava-sıvı seviyesi) veya tercihen CBCT kullanılır. CBCT üç boyutlu detaylı değerlendirme sağlar. Enfeksiyon varlığında önce sinüzit tedavisi (antibiyotik, dekonjestan) yapılmalıdır."
+    },
+    {
+      "id": "q-068",
+      "number": 68,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "İnferior alveoler sinir bloğu anestezisinde (IANB) iğne ucunun hedeflediği anatomik landmark aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Foramen mentale"
+        },
+        {
+          "key": "B",
+          "text": "Lingula mandibulae (spina Spix)"
+        },
+        {
+          "key": "C",
+          "text": "Fossa retromolaris"
+        },
+        {
+          "key": "D",
+          "text": "Tuber maxillae"
+        },
+        {
+          "key": "E",
+          "text": "Processus coronoideus"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "IANB'de hedef lingula mandibulae'dir (Spix çıkıntısı). İğne ucu lingula yakınında, foramen mandibulae girişinin hemen üzerinde n. alveolaris inferior'a ulaşır. Pterygomandibular raphe ve okluzal düzlem referans noktaları olarak kullanılır."
+    },
+    {
+      "id": "q-069",
+      "number": 69,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Odontojenik enfeksiyonlarda en sık izole edilen anaerobik bakteri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Staphylococcus aureus"
+        },
+        {
+          "key": "B",
+          "text": "Escherichia coli"
+        },
+        {
+          "key": "C",
+          "text": "Prevotella ve Peptostreptococcus türleri"
+        },
+        {
+          "key": "D",
+          "text": "Pseudomonas aeruginosa"
+        },
+        {
+          "key": "E",
+          "text": "Mycobacterium tuberculosis"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Odontojenik enfeksiyonlar genellikle polimikrobiyal olup aerob-anaerob karışık floradan oluşur. Anaeroblar arasında Prevotella, Peptostreptococcus ve Fusobacterium; aeroblar arasında ise Streptococcus viridans grubu en sık izole edilir."
+    },
+    {
+      "id": "q-070",
+      "number": 70,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Cerrahisi",
+      "prompt": "Ludwig anjini (angina ludovici) ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bilateral submandibular, sublingual ve submental boşlukların difüz selülitidir"
+        },
+        {
+          "key": "B",
+          "text": "En sık alt 2. ve 3. molar dişlerin enfeksiyonlarından kaynaklanır"
+        },
+        {
+          "key": "C",
+          "text": "Ağız tabanında sert, endüre şişlik ve dil elevasyonu görülür"
+        },
+        {
+          "key": "D",
+          "text": "Hava yolu obstrüksiyonu riski düşüktür ve ambulatuar tedavi yeterlidir"
+        },
+        {
+          "key": "E",
+          "text": "Tedavide acil havayolu güvenliği, IV antibiyotik ve gerekirse cerrahi drenaj uygulanır"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Ludwig anjini hava yolu obstrüksiyonu nedeniyle hayatı tehdit eden bir acildir. Dil ve ağız tabanı elevasyonu hava yolunu tıkayabilir. Hastanede acil havayolu yönetimi (entübasyon/trakeotomi), yüksek doz IV antibiyotik ve gerekirse cerrahi drenaj uygulanmalıdır."
+    },
+    {
+      "id": "q-071",
+      "number": 71,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Panoramik radyografide (ortopantomogram) en sık karşılaşılan artefakt aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasta hareketine bağlı bulanıklık"
+        },
+        {
+          "key": "B",
+          "text": "Ghost (hayalet) görüntüsü"
+        },
+        {
+          "key": "C",
+          "text": "Servikal vertebra süperpozisyonu"
+        },
+        {
+          "key": "D",
+          "text": "Hava boşluğu radyolüsensisi"
+        },
+        {
+          "key": "E",
+          "text": "Metal restorasyonlara bağlı streak artefaktı"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Panoramik radyografide karşı taraftaki yoğun objelerin (metal restorasyonlar, küpeler) x-ışını kaynağı tarafındaki görüntü katmanında hayalet (ghost) görüntü oluşturması en sık artefakttır. Ghost görüntü daha yukarıda, bulanık ve büyümüş olarak karşı tarafa yansır."
+    },
+    {
+      "id": "q-072",
+      "number": 72,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "CBCT (Cone Beam Computed Tomography) görüntülemede konvansiyonel CT'ye göre en önemli avantaj aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yumuşak doku kontrastı daha iyidir"
+        },
+        {
+          "key": "B",
+          "text": "Daha düşük radyasyon dozu ile yeterli kemik detayı sağlar"
+        },
+        {
+          "key": "C",
+          "text": "Metal artefaktlardan etkilenmez"
+        },
+        {
+          "key": "D",
+          "text": "Renkli görüntü üretir"
+        },
+        {
+          "key": "E",
+          "text": "Tüm vücut taraması yapılabilir"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "CBCT, konvansiyonel CT'ye göre önemli ölçüde düşük radyasyon dozu (1/6-1/50) ile dentomaksillofasiyal bölgenin yüksek çözünürlüklü sert doku görüntülemesini sağlar. Ancak yumuşak doku kontrastı CT'den düşüktür."
+    },
+    {
+      "id": "q-073",
+      "number": 73,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Periapikal radyografide internal rezorpsiyon ile external rezorpsiyonu ayırt etmede kullanılan yöntem aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitalite testi"
+        },
+        {
+          "key": "B",
+          "text": "Clark kuralı (SLOB tekniği - tüp kaydırma)"
+        },
+        {
+          "key": "C",
+          "text": "Perküsyon testi"
+        },
+        {
+          "key": "D",
+          "text": "Palpasyon"
+        },
+        {
+          "key": "E",
+          "text": "Elektrik pulpa testi"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Clark kuralında (Same Lingual Opposite Buccal) farklı açılardan alınan radyografilerde lezyon kök konturunda ise ve tüp kaydırmasıyla lezyon hareket ederse eksternal; hareket etmezse (kök kanalıyla birlikte kalırsa) internal rezorpsiyondur."
+    },
+    {
+      "id": "q-074",
+      "number": 74,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Aşağıdaki radyolojik bulgulardan hangisi odontojenik keratokist (OKK/keratokistik odontojenik tümör) için en karakteristiktir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Güneş ışını (sunray/sunburst) paterni"
+        },
+        {
+          "key": "B",
+          "text": "İyi sınırlı, sklerotik kenarları olan uni veya multiloküler radyolüsensi"
+        },
+        {
+          "key": "C",
+          "text": "Yaygın radyoopak kitle"
+        },
+        {
+          "key": "D",
+          "text": "Periosteal soğan zarı (onion skin) reaksiyonu"
+        },
+        {
+          "key": "E",
+          "text": "Floating teeth (yüzen dişler) görünümü"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "OKK radyografide iyi sınırlı, kortikal kemik kenarları olan uni veya multiloküler radyolüsensi olarak görülür. Mandibula posterior bölgede ve ramusda sıktır. Anteroposterior yönde büyüme eğilimi gösterir ve nüks oranı yüksektir."
+    },
+    {
+      "id": "q-075",
+      "number": 75,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Mandibular torus aşağıdaki bölgelerden hangisinde ve radyolojik olarak nasıl görülür?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibula angulus bölgesinde, radyolüsent"
+        },
+        {
+          "key": "B",
+          "text": "Mandibula lingual yüzeyde premolar bölgede, bilateral radyoopak"
+        },
+        {
+          "key": "C",
+          "text": "Mandibula bukkal yüzeyde molar bölgede, radyolüsent"
+        },
+        {
+          "key": "D",
+          "text": "Mandibula simfiz bölgesinde, karışık radyolüsent-radyoopak"
+        },
+        {
+          "key": "E",
+          "text": "Mandibula kondil başında, radyoopak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Torus mandibularis, mandibula lingual yüzeyinde genellikle premolar bölgede, bilateral kemik eksostozudur. Radyolojik olarak iyi sınırlı, homojen radyoopak kitle olarak görülür. Palatal bölgede görülene torus palatinus denir."
+    },
+    {
+      "id": "q-076",
+      "number": 76,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Radyolojik olarak 'ground glass' (buzlu cam) görünümü veren patoloji aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ameloblastoma"
+        },
+        {
+          "key": "B",
+          "text": "Fibröz displazi"
+        },
+        {
+          "key": "C",
+          "text": "Odontoma"
+        },
+        {
+          "key": "D",
+          "text": "Osteosarkom"
+        },
+        {
+          "key": "E",
+          "text": "Basit kemik kisti"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Fibröz displazi radyolojik olarak 'ground glass' (buzlu cam) veya 'portakal kabuğu' (peau d'orange) görünümü verir. Normal kemik, fibröz doku ve immatür kemik ile yer değiştirir. Sınırları belirsiz olup çevre kemikle devamlılık gösterir."
+    },
+    {
+      "id": "q-077",
+      "number": 77,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Dentigeröz kist (foliküler kist) radyolojik olarak aşağıdaki özelliklerden hangisi ile tanımlanır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diş kökü ucuyla ilişkili radyolüsensi"
+        },
+        {
+          "key": "B",
+          "text": "Sürmemiş dişin kronunu çevreleyen, mine-sement birleşiminden başlayan uniloküler radyolüsensi"
+        },
+        {
+          "key": "C",
+          "text": "Dişlerle ilişkisiz multiloküler radyolüsensi"
+        },
+        {
+          "key": "D",
+          "text": "Bilateral mandibula ramusu radyolüsensisi"
+        },
+        {
+          "key": "E",
+          "text": "Diş kökünde yaygın rezorpsiyon ile birlikte radyoopak kitle"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Dentigeröz kist, sürmemiş bir dişin kronunu çevreleyen, mine-sement birleşiminden başlayan, iyi sınırlı kortikal kenarları olan uniloküler radyolüsensi olarak görülür. En sık alt 3. molar ve üst kaninlerle ilişkilidir."
+    },
+    {
+      "id": "q-078",
+      "number": 78,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "ALARA (As Low As Reasonably Achievable) prensibi ile ilgili aşağıdakilerden hangisi doğru değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Radyasyon dozunu mümkün olduğunca düşük tutmayı amaçlar"
+        },
+        {
+          "key": "B",
+          "text": "Gereksiz tekrar çekimlerden kaçınmayı içerir"
+        },
+        {
+          "key": "C",
+          "text": "Eşik altı dozlarda hiçbir biyolojik etki oluşmayacağını garanti eder"
+        },
+        {
+          "key": "D",
+          "text": "Kolimasyonun doğru kullanımını kapsar"
+        },
+        {
+          "key": "E",
+          "text": "Hasta ve personel koruma ekipmanlarının kullanımını içerir"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "ALARA prensibi lineer eşiksiz (linear no-threshold) modele dayanır; bu modele göre ne kadar düşük olursa olsun her doz radyasyonun potansiyel biyolojik etkisi vardır. Eşik altı dozun güvenli olduğu garantisi verilmez."
+    },
+    {
+      "id": "q-079",
+      "number": 79,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Periapical semental displazi (PCD) ile ilgili aşağıdaki radyolojik özelliklerden hangisi erken (osteolitik) evreyi tanımlar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yoğun radyoopak kitle çevreleyen radyolüsent halo"
+        },
+        {
+          "key": "B",
+          "text": "Karışık (radyolüsent-radyoopak) görünüm"
+        },
+        {
+          "key": "C",
+          "text": "Peripaikal bölgede iyi sınırlı radyolüsensi (vital dişlerde)"
+        },
+        {
+          "key": "D",
+          "text": "Yaygın skleroz tüm mandibulada"
+        },
+        {
+          "key": "E",
+          "text": "Diş köklerinde rezorpsiyon"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "PCD'nin erken (osteolitik) evresinde vital alt anterior dişlerin kök uçlarında iyi sınırlı radyolüsensi görülür ve periapikal granülom/kistle karışabilir. Dişlerin vital olması ayırıcı tanıda kritiktir. İlerleyen evrelerde karışık ve sonra radyoopak görünüm alır."
+    },
+    {
+      "id": "q-080",
+      "number": 80,
+      "section": "klinik-bilimler",
+      "subject": "Ağız, Diş ve Çene Radyolojisi",
+      "prompt": "Aşağıdaki radyolojik inceleme yöntemlerinden hangisinde hasta iyonize radyasyona maruz kalmaz?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Panoramik radyografi"
+        },
+        {
+          "key": "B",
+          "text": "CBCT"
+        },
+        {
+          "key": "C",
+          "text": "Bilgisayarlı tomografi (CT)"
+        },
+        {
+          "key": "D",
+          "text": "Manyetik rezonans görüntüleme (MRG)"
+        },
+        {
+          "key": "E",
+          "text": "Sefalometrik radyografi"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "MRG, güçlü manyetik alan ve radyofrekans dalgaları kullanır; iyonize radyasyon içermez. Bu nedenle özellikle yumuşak doku değerlendirmesinde (TME disk, tükürük bezi, tümör evrelemesi) ve radyasyon riskinden kaçınılması gereken durumlarda tercih edilir."
+    },
+    {
+      "id": "q-081",
+      "number": 81,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "2017 Periodontal Hastalıkların Sınıflamasına göre, evre (stage) belirlemesinde temel kriter aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hastanın yaşı"
+        },
+        {
+          "key": "B",
+          "text": "Cinsiyeti"
+        },
+        {
+          "key": "C",
+          "text": "Klinik ataşman kaybı ve radyografik kemik kaybı miktarı"
+        },
+        {
+          "key": "D",
+          "text": "Kan glikoz düzeyi"
+        },
+        {
+          "key": "E",
+          "text": "Tükürük akış hızı"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "2017 sınıflamasında periodontitis evresi (Stage I-IV), hastalığın şiddetini belirler. Temel kriterler interdental klinik ataşman kaybı (CAL) ve radyografik kemik kaybıdır. Diş kaybı ve komplekslik faktörleri de değerlendirilir. Grade (A-C) ise progresyon hızını belirler."
+    },
+    {
+      "id": "q-082",
+      "number": 82,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Subgingival küretaj ve kök yüzeyi düzleştirmesinin (SRP) birincil amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alveoler kemik rejenerasyonu sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Kök yüzeyindeki bakteriyel biyofilm ve enfekte sementi uzaklaştırmak"
+        },
+        {
+          "key": "C",
+          "text": "Dişeti resesyonunu tedavi etmek"
+        },
+        {
+          "key": "D",
+          "text": "Diş hareketliliğini azaltmak"
+        },
+        {
+          "key": "E",
+          "text": "Estetik dişeti konturunu düzeltmek"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "SRP'nin temel amacı, kök yüzeyindeki subgingival biyofilmi, endotoksinleri (LPS) ve enfekte sement tabakasını mekanik olarak uzaklaştırarak biyolojik olarak uyumlu bir kök yüzeyi oluşturmak ve periodontal dokularda iyileşmeyi sağlamaktır."
+    },
+    {
+      "id": "q-083",
+      "number": 83,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Aşağıdakilerden hangisi periodontal cep derinliği ölçümünde yanlış değerlendirmeye neden olan faktörlerden biri değildir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sondalama basıncının aşırı olması"
+        },
+        {
+          "key": "B",
+          "text": "Sondalama açısının diş uzun aksına paralel olmaması"
+        },
+        {
+          "key": "C",
+          "text": "Subgingival kalkülüsün sondanın ilerlemesini engellemesi"
+        },
+        {
+          "key": "D",
+          "text": "Sondanın kalibrasyonunun düzenli yapılması"
+        },
+        {
+          "key": "E",
+          "text": "Enflamasyonun şiddetli olması (sonda dokuyu penetre eder)"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Sondanın düzenli kalibrasyonu doğru ölçüm yapılmasını sağlar ve hata kaynağı değildir. Aşırı basınç, yanlış açı, subgingival kalkülüs ve şiddetli enflamasyon ise yanlış ölçüme neden olan faktörlerdir."
+    },
+    {
+      "id": "q-084",
+      "number": 84,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Guided tissue regeneration (GTR) tekniğinde membran kullanımının amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kemik grefti yerinde tutmak"
+        },
+        {
+          "key": "B",
+          "text": "Epitelin ve bağ dokusu hücrelerinin defekt alanına hızlı göçünü engelleyerek periodontal ligament ve kemik rejenerasyonuna olanak tanımak"
+        },
+        {
+          "key": "C",
+          "text": "Antibakteriyel bariyer oluşturmak"
+        },
+        {
+          "key": "D",
+          "text": "Kan pıhtısının oluşumunu önlemek"
+        },
+        {
+          "key": "E",
+          "text": "Dişeti resesyonunu kapatmak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "GTR'de bariyer membran, hızlı çoğalan gingival epitel ve bağ dokusu hücrelerinin kemik defektine göçünü engeller. Bu sayede daha yavaş çoğalan PDL hücreleri, sement ve alveoler kemiğin rejenerasyonu için zaman kazanır (Melcher'in hücresel dışlama prensibi)."
+    },
+    {
+      "id": "q-085",
+      "number": 85,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Dişeti büyümesine (gingival hiperplazi) neden olan ilaç grubu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Antihistaminikler"
+        },
+        {
+          "key": "B",
+          "text": "Proton pompası inhibitörleri"
+        },
+        {
+          "key": "C",
+          "text": "Kalsiyum kanal blokerleri (nifedipin), fenitoin ve siklosporin"
+        },
+        {
+          "key": "D",
+          "text": "ACE inhibitörleri"
+        },
+        {
+          "key": "E",
+          "text": "Statinler"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "İlaca bağlı dişeti büyümesinin üç klasik nedeni: fenitoin (antiepileptik), siklosporin (immünsüpresif) ve nifedipin (kalsiyum kanal blokeri). Mekanizma kollajen yıkımının inhibisyonu ve fibroblast proliferasyonudur. Plak kontrolü şiddeti etkiler."
+    },
+    {
+      "id": "q-086",
+      "number": 86,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Furkasyon tutulumunda Glickman Sınıf III aşağıdaki durumlardan hangisini ifade eder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Horizontal kemik kaybı var ancak sonda girmiyor"
+        },
+        {
+          "key": "B",
+          "text": "Furkasyon bölgesinde sonda kısmen ilerliyor (parsiyel)"
+        },
+        {
+          "key": "C",
+          "text": "Furkasyon bölgesinde sonda tamamen geçiyor ancak klinik olarak kapalı (doku ile kaplı)"
+        },
+        {
+          "key": "D",
+          "text": "Furkasyon bölgesi klinik olarak görülür, tamamen açık"
+        },
+        {
+          "key": "E",
+          "text": "Furkasyon tutulumu yoktur"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Glickman sınıflaması: Sınıf I - suprakrestal kemik kaybı, sonda girmez. Sınıf II - horizontal kemik kaybı, sonda kısmen girer. Sınıf III - sonda tamamen geçer ama doku ile örtülüdür. Sınıf IV - sonda tamamen geçer, furkasyon açıkta ve görünür."
+    },
+    {
+      "id": "q-087",
+      "number": 87,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Serbest dişeti grefti (free gingival graft) operasyonunda greft materyalinin alındığı donör saha genellikle aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vestibül mukozası"
+        },
+        {
+          "key": "B",
+          "text": "Palatinal keratinize mukoza"
+        },
+        {
+          "key": "C",
+          "text": "Yanak mukozası"
+        },
+        {
+          "key": "D",
+          "text": "Retromolar pad"
+        },
+        {
+          "key": "E",
+          "text": "Dil dorsumu"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Serbest dişeti greftinde donör saha genellikle palatal mukozadır (premolar bölge). Burada yeterli kalınlıkta keratinize doku bulunur. Greft, alıcı sahaya serbest olarak transfer edilir ve neovaskülarizasyon ile iyileşir."
+    },
+    {
+      "id": "q-088",
+      "number": 88,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Agresif periodontitisin (güncel sınıflamada 'molar-insizör paterni gösteren periodontitis') klasik mikrobiyal etiyolojisinde en sık saptanan bakteri aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Streptococcus mutans"
+        },
+        {
+          "key": "B",
+          "text": "Porphyromonas gingivalis"
+        },
+        {
+          "key": "C",
+          "text": "Aggregatibacter actinomycetemcomitans"
+        },
+        {
+          "key": "D",
+          "text": "Candida albicans"
+        },
+        {
+          "key": "E",
+          "text": "Staphylococcus aureus"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "A. actinomycetemcomitans (özellikle JP2 klonu), lokalize agresif periodontitis (molar-insizör paterni) ile güçlü ilişkilidir. Lökotoksin üretimi ile nötrofilleri ve monositleri lizise uğratır. Bu patojen genç bireylerde hızlı kemik yıkımına neden olur."
+    },
+    {
+      "id": "q-089",
+      "number": 89,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Dişeti oluğu sıvısı (GCF - Gingival Crevicular Fluid) ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sağlıklı dişetinde hiç salgılanmaz"
+        },
+        {
+          "key": "B",
+          "text": "Tükürük bezlerinden kaynaklanır"
+        },
+        {
+          "key": "C",
+          "text": "Serum transüdatı/eksüdatı niteliğindedir ve enflamasyonla miktarı artar"
+        },
+        {
+          "key": "D",
+          "text": "Yalnızca IgM içerir"
+        },
+        {
+          "key": "E",
+          "text": "pH değeri her zaman asidiktir"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "GCF, sulkuler epitelin altındaki gingival pleksustan kaynaklanan bir serum transüdatı (sağlıkta) veya enflamatuar eksüdatıdır (hastalıkta). Enflamasyonla miktarı artar. İçeriğinde immünglobulinler (IgG, IgA, IgM), kompleman, sitokinler ve enzimler bulunur."
+    },
+    {
+      "id": "q-090",
+      "number": 90,
+      "section": "klinik-bilimler",
+      "subject": "Periodontoloji",
+      "prompt": "Mine matriks türevleri (Emdogain - Amelogenin) uygulamasının periodontal rejenerasyondaki etki mekanizması aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Antibakteriyel etki gösterir"
+        },
+        {
+          "key": "B",
+          "text": "Diş gelişimindeki biyolojik olayları (sementogenez) taklit ederek gerçek rejenerasyonu indükler"
+        },
+        {
+          "key": "C",
+          "text": "Mekanik bariyer oluşturur"
+        },
+        {
+          "key": "D",
+          "text": "Kemik grefti yerine kullanılır"
+        },
+        {
+          "key": "E",
+          "text": "Dişeti büyümesini uyarır"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Emdogain (amelogenin), diş gelişimi sırasında Hertwig epitel kılıfının salgıladığı mine matriks proteinlerini içerir. Kök yüzeyine uygulandığında aselüler sement, PDL ve alveoler kemik oluşumunu uyararak gerçek periodontal rejenerasyonu indükler."
+    },
+    {
+      "id": "q-091",
+      "number": 91,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Angle Sınıf II Bölüm 1 maloklüzyonun karakteristik klinik bulgusu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibular prognatizm"
+        },
+        {
+          "key": "B",
+          "text": "Maksiller insizörlerin protrüze olması ve artmış overjet"
+        },
+        {
+          "key": "C",
+          "text": "Anterior crossbite"
+        },
+        {
+          "key": "D",
+          "text": "Openbite ve posterior crossbite"
+        },
+        {
+          "key": "E",
+          "text": "Edge-to-edge insizör ilişkisi"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Angle Sınıf II/1'de üst birinci molar alt birinci molara göre mesiale konumludur (veya alt molar distalde). Maksiller insizörler protrüze ve proinkline olup artmış overjet vardır. Tipik olarak konveks profil ve retrognatik mandibula görülür."
+    },
+    {
+      "id": "q-092",
+      "number": 92,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Sefalometrik analizde SNA açısının normalden büyük olması aşağıdakilerden hangisini gösterir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibular retrognatizm"
+        },
+        {
+          "key": "B",
+          "text": "Maksiller prognatizm (maksillanın kraniuma göre önde konumu)"
+        },
+        {
+          "key": "C",
+          "text": "Normal iskeletsel ilişki"
+        },
+        {
+          "key": "D",
+          "text": "Uzun yüz paterni"
+        },
+        {
+          "key": "E",
+          "text": "Mandibular prognatizm"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "SNA açısı (normu ~82°), maksillanın anterior kranial tabana göre anteroposterior konumunu gösterir. Artmış SNA maksiller prognatizmi, azalmış SNA maksiller retrognatizmi ifade eder. SNB açısı ise mandibula pozisyonunu değerlendirir."
+    },
+    {
+      "id": "q-093",
+      "number": 93,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Ortodontik diş hareketinde en büyük kuvvet gerektiren hareket tipi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tipping (devrilme)"
+        },
+        {
+          "key": "B",
+          "text": "Bodily (translasyon/gövdesel hareket)"
+        },
+        {
+          "key": "C",
+          "text": "Rotasyon (dönme)"
+        },
+        {
+          "key": "D",
+          "text": "İntrüzyon (gömme)"
+        },
+        {
+          "key": "E",
+          "text": "Ekstrüzyon (uzatma)"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "İntrüzyon, kuvvetin kök apeksine yönlendirilmesi gerektiği ve küçük bir periodontal ligament alanına uygulandığı için en büyük kuvvet gerektiren ve en zor hareket tipidir. Kök rezorpsiyonu riski de en yüksek harekettir."
+    },
+    {
+      "id": "q-094",
+      "number": 94,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Fonksiyonel ortopedik apareylerden Twin Block'un etki mekanizması aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maksillanın büyümesini inhibe eder"
+        },
+        {
+          "key": "B",
+          "text": "Mandibulayı öne konumlandırarak kondiler büyümeyi stimüle eder"
+        },
+        {
+          "key": "C",
+          "text": "Dişleri ekstrüze eder"
+        },
+        {
+          "key": "D",
+          "text": "Palatal genişleme sağlar"
+        },
+        {
+          "key": "E",
+          "text": "Üst kesicileri retrüze eder"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Twin Block, üst ve alt akrilik plaklardan oluşan fonksiyonel aparey olup mandibulayı sürekli öne konumlandırarak kondil ve ramustan büyümeyi stimüle eder. Sınıf II/1 maloklüzyonun büyüme döneminde tedavisinde sık kullanılır."
+    },
+    {
+      "id": "q-095",
+      "number": 95,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Hızlı maksiller genişletme (RME) apareyinin etkisi primer olarak aşağıdaki yapılardan hangisi üzerinedir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibular simfiz"
+        },
+        {
+          "key": "B",
+          "text": "Palatal sütür (sutura palatina mediana)"
+        },
+        {
+          "key": "C",
+          "text": "Zigomatikomaksiller sütür"
+        },
+        {
+          "key": "D",
+          "text": "Temporomandibular eklem"
+        },
+        {
+          "key": "E",
+          "text": "Sfenopalatinal sütür"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "RME (Hyrax, Haas) sutura palatina mediana'yı açarak transversal maksiller genişleme sağlar. Diastema oluşumu başarılı sütür açılmasının klinik kanıtıdır. İskeletsel etkisi puberte öncesi dönemde (sütür kapanmadan) en fazladır."
+    },
+    {
+      "id": "q-096",
+      "number": 96,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Ortodontik tedavi sırasında kök rezorpsiyonu riskini artıran en önemli faktör aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Düşük kuvvet uygulaması"
+        },
+        {
+          "key": "B",
+          "text": "Kısa süreli tedavi"
+        },
+        {
+          "key": "C",
+          "text": "Uzun tedavi süresi ve aşırı kuvvet uygulaması"
+        },
+        {
+          "key": "D",
+          "text": "Elastik kullanımı"
+        },
+        {
+          "key": "E",
+          "text": "Pasif archwire kullanımı"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Kök rezorpsiyonunda tedavi süresinin uzunluğu ve uygulanan kuvvetin büyüklüğü en önemli risk faktörleridir. Özellikle intrüzif kuvvetler en yüksek rezorpsiyon riskini taşır. Genetik yatkınlık ve kök morfolojisi de önemli predispozan faktörlerdir."
+    },
+    {
+      "id": "q-097",
+      "number": 97,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Leeway space (E alanı) kavramı aşağıdakilerden hangisini ifade eder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daimi kesici dişlerin süt kesici dişlerden daha büyük olması"
+        },
+        {
+          "key": "B",
+          "text": "Süt 2. premolar ile süt kanin arasındaki boşluk"
+        },
+        {
+          "key": "C",
+          "text": "Süt kanin, süt 1. molar ve süt 2. moların toplam mesiodistal boyutunun, daimi kanin, 1. premolar ve 2. premolardan daha büyük olmasından kaynaklanan fark"
+        },
+        {
+          "key": "D",
+          "text": "Üst ve alt ark boyları arasındaki fark"
+        },
+        {
+          "key": "E",
+          "text": "Mandibulanın büyümesiyle oluşan posterior boşluk"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Leeway space, süt C+D+E dişlerinin toplam mesiodistal genişliğinin, yerine gelecek daimi 3+4+5 dişlerinden büyük olmasından kaynaklanan fark miktarıdır. Alt çenede ~1.7 mm/taraf, üst çenede ~0.9 mm/taraftır (Nance değerleri)."
+    },
+    {
+      "id": "q-098",
+      "number": 98,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Maksiller retraksiyon (headgear) tedavisinde kullanılan yüksek-çekme (high-pull) headgear'ın etkisi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maksillanın aşağı ve öne büyümesini uyarır"
+        },
+        {
+          "key": "B",
+          "text": "Maksillanın öne büyümesini kısıtlar ve intrüzif etki gösterir"
+        },
+        {
+          "key": "C",
+          "text": "Mandibulayı öne konumlandırır"
+        },
+        {
+          "key": "D",
+          "text": "Alt molarları distalize eder"
+        },
+        {
+          "key": "E",
+          "text": "Anterior dişleri protrüze eder"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "High-pull headgear, kuvvet vektörü direnç merkezinin üzerinden geçtiğinde maksillanın sagittal büyümesini kısıtlar, üst molarları distalize eder ve intrüzif etki gösterir. Dikey büyüme kontrolünde etkilidir (özellikle hiperdiverjant hastalarda)."
+    },
+    {
+      "id": "q-099",
+      "number": 99,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Bolton analizi aşağıdakilerden hangisini değerlendirir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "İskeletsel uyumsuzluğu"
+        },
+        {
+          "key": "B",
+          "text": "Yumuşak doku profilini"
+        },
+        {
+          "key": "C",
+          "text": "Üst ve alt diş ark boylarını"
+        },
+        {
+          "key": "D",
+          "text": "Üst ve alt dişlerin mesiodistal boyut oranlarını"
+        },
+        {
+          "key": "E",
+          "text": "Kranial taban açısını"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "Bolton analizi, üst ve alt dişlerin toplam mesiodistal boyutları arasındaki oranı değerlendirir. Anterior oran (üst 3-3/alt 3-3) ve overall oran (üst 6-6/alt 6-6) hesaplanır. Uyumsuzluk varsa ideal oklüzyon elde edilemez."
+    },
+    {
+      "id": "q-100",
+      "number": 100,
+      "section": "klinik-bilimler",
+      "subject": "Ortodonti",
+      "prompt": "Nance holding arch'ın kullanım endikasyonu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mandibular genişletme"
+        },
+        {
+          "key": "B",
+          "text": "Üst molar dişlerin mesiale hareketini engellemek (leeway space koruma)"
+        },
+        {
+          "key": "C",
+          "text": "Alt kesici dişleri düzleştirmek"
+        },
+        {
+          "key": "D",
+          "text": "Açık kapanışı kapatmak"
+        },
+        {
+          "key": "E",
+          "text": "Mandibulayı öne almak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Nance holding arch, üst birinci molarlar arasında uzanan pasif bir lingual ark olup palatinal akrilik düğme ile desteklenir. Temel amacı, erken süt dişi kaybında veya tedavi sırasında üst molarların mesializasyonunu engelleyerek ark boyunu korumaktır."
+    },
+    {
+      "id": "q-101",
+      "number": 101,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Pulpanın reversibl ve irreversibl pulpitis ayrımında en güvenilir klinik bulgu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Spontan ağrı varlığı ve uyaran kaldırıldıktan sonra ağrının devam etmesi"
+        },
+        {
+          "key": "B",
+          "text": "Perküsyon hassasiyeti"
+        },
+        {
+          "key": "C",
+          "text": "Radyografik bulgu"
+        },
+        {
+          "key": "D",
+          "text": "Dişin renk değişikliği"
+        },
+        {
+          "key": "E",
+          "text": "Diş hareketliliği"
+        }
+      ],
+      "correctOption": "A",
+      "explanation": "İrreversibl pulpitte spontan, lingering (uyaran kalktıktan sonra devam eden) ve/veya gece ağrısı vardır. Reversibl pulpitte ağrı yalnızca uyaranla başlar ve uyaran kalktığında hemen geçer. Bu ayrım tedavi planlamasında kritik öneme sahiptir."
+    },
+    {
+      "id": "q-102",
+      "number": 102,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Kök kanal tedavisinde çalışma boyunun belirlenmesinde kullanılan elektronik apeks bulucu hangi prensiple çalışır?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ultrason yansıması"
+        },
+        {
+          "key": "B",
+          "text": "Manyetik rezonans"
+        },
+        {
+          "key": "C",
+          "text": "Empedans/frekans değişimi ölçümü"
+        },
+        {
+          "key": "D",
+          "text": "Termal sensör"
+        },
+        {
+          "key": "E",
+          "text": "Optik fiber görüntüleme"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "Modern elektronik apeks bulucular (3. ve 4. nesil) çoklu frekans empedans ölçümü prensibine dayalıdır. Eğenin kök kanalı içinde ilerlerken empedans değişimini ölçerek apikal foramene yaklaşımı hesaplar. Root ZX ve benzeri cihazlar bu teknolojiyi kullanır."
+    },
+    {
+      "id": "q-103",
+      "number": 103,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Kök kanal şekillendirilmesinde NiTi (Nikel-Titanyum) eğelerin paslanmaz çelik eğelere göre en önemli avantajı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha ucuzdur"
+        },
+        {
+          "key": "B",
+          "text": "Süper elastikiyete sahip olması ile eğri kanallarda orjinal kanal şeklini korur"
+        },
+        {
+          "key": "C",
+          "text": "Daha sert olduğu için daha hızlı keser"
+        },
+        {
+          "key": "D",
+          "text": "Sterilizasyona daha dayanıklıdır"
+        },
+        {
+          "key": "E",
+          "text": "Radyografide daha iyi görünür"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "NiTi alaşımının süper elastikiyeti (shape memory effect ve superelasticity) eğri kanallarda eğenin kanal anatomisine uyum sağlamasını ve orijinal kanal şeklinin korunmasını sağlar. Bu özellik ledge, zip, perforasyon gibi prosedürel hataları azaltır."
+    },
+    {
+      "id": "q-104",
+      "number": 104,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Kök kanal irrigasyonunda sodyum hipoklorit (NaOCl) kullanımının temel avantajı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Smear tabakasını tamamen uzaklaştırır"
+        },
+        {
+          "key": "B",
+          "text": "Organik doku çözücü ve güçlü antibakteriyel etkiye sahiptir"
+        },
+        {
+          "key": "C",
+          "text": "Dentin yapısını güçlendirir"
+        },
+        {
+          "key": "D",
+          "text": "Kalsiyum hidroksit ile uyumsuzdur"
+        },
+        {
+          "key": "E",
+          "text": "Apikal bölgede kullanımı tamamen güvenlidir"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "NaOCl, kök kanal tedavisinin 'altın standart' irrigasyon solüsyonudur. Güçlü organik doku çözücü etkisi (nekrotik pulpa artıkları, kollajen) ve geniş spektrumlu antibakteriyel aktivitesi vardır. Ancak smear tabakasının inorganik bileşenini çözemez; bunun için EDTA gereklidir."
+    },
+    {
+      "id": "q-105",
+      "number": 105,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "MTA (Mineral Trioxide Aggregate) kullanımının endikasyonları arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Perforasyon tamiri"
+        },
+        {
+          "key": "B",
+          "text": "Apeksifikasyon"
+        },
+        {
+          "key": "C",
+          "text": "Retrograd dolgu materyali"
+        },
+        {
+          "key": "D",
+          "text": "Kanal içi post simantasyonu"
+        },
+        {
+          "key": "E",
+          "text": "Direkt pulpa kuafajı"
+        }
+      ],
+      "correctOption": "D",
+      "explanation": "MTA; perforasyon tamiri, apeksifikasyon, retrograd dolgu, direkt pulpa kuafajı, vital pulpa tedavisi ve apikal bariyer oluşturma gibi endikasyonlarda kullanılır. Kanal içi post simantasyonu MTA endikasyonu değildir; bu amaçla rezin siman veya cam iyonomer kullanılır."
+    },
+    {
+      "id": "q-106",
+      "number": 106,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Kök kanal tedavisi sonrası kalan bakterilerin eliminasyonu için kanal içi medikament olarak en yaygın kullanılan materyal aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Klorheksidin jel"
+        },
+        {
+          "key": "B",
+          "text": "Kalsiyum hidroksit [Ca(OH)2]"
+        },
+        {
+          "key": "C",
+          "text": "Formokrezol"
+        },
+        {
+          "key": "D",
+          "text": "Antibiyotik pasta (triple antibiotic paste)"
+        },
+        {
+          "key": "E",
+          "text": "Çinko oksit"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Ca(OH)2, yüksek pH'ı (~12.5) ile güçlü antibakteriyel etki gösterir, kalan bakterileri elimine eder, periapikal iyileşmeyi destekler ve kanal içi eksüdasyonu kontrol eder. Seanslar arası en yaygın kullanılan kanal içi medikamenttir."
+    },
+    {
+      "id": "q-107",
+      "number": 107,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Kanal tedavisi sonrası vertikal kök kırığının en önemli predispozan faktörü aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Uzun süreli Ca(OH)2 kullanımı"
+        },
+        {
+          "key": "B",
+          "text": "Aşırı kanal genişletmesi ve post yerleştirilmesi"
+        },
+        {
+          "key": "C",
+          "text": "Yetersiz irrigasyon"
+        },
+        {
+          "key": "D",
+          "text": "Kısa dolgu yapılması"
+        },
+        {
+          "key": "E",
+          "text": "MTA kullanımı"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Aşırı kanal genişletmesi kalan dentin duvar kalınlığını azaltır ve post yerleştirilmesi sırasında uygulanan lateral ve apikal kuvvetler kırık riskini artırır. Vertikal kök kırığı genellikle prognozun kötü olduğu bir komplikasyondur."
+    },
+    {
+      "id": "q-108",
+      "number": 108,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Travma sonucu lükse olmuş daimi dişte ideal replantasyon süresi aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 saat içinde"
+        },
+        {
+          "key": "B",
+          "text": "30 dakika içinde (ideal) - kuru ortamda 60 dakikayı geçmemeli"
+        },
+        {
+          "key": "C",
+          "text": "6 saat içinde"
+        },
+        {
+          "key": "D",
+          "text": "24 saat içinde"
+        },
+        {
+          "key": "E",
+          "text": "Replantasyon yapılmamalı"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Avülse dişin replantasyonunda ekstraoral kuru süre en kritik faktördür. PDL hücrelerinin canlılığı için 30 dakika içinde replantasyon idealdir. Kuru ortamda 60 dakikayı aşan sürede PDL nekrozu gelişir ve ankiloz/rezorpsiyon riski artar. Salin, süt veya Hank solüsyonunda taşınmalıdır."
+    },
+    {
+      "id": "q-109",
+      "number": 109,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Apeksifikasyon tedavisinde MTA apikal plug tekniğinin geleneksel Ca(OH)2 apeksifikasyonuna göre en önemli avantajı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Daha ucuz olması"
+        },
+        {
+          "key": "B",
+          "text": "Daha kısa sürede apikal bariyer oluşturarak tedaviyi tek seansta tamamlayabilme"
+        },
+        {
+          "key": "C",
+          "text": "Kök gelişimini devam ettirmesi"
+        },
+        {
+          "key": "D",
+          "text": "Antibakteriyel etkisinin daha güçlü olması"
+        },
+        {
+          "key": "E",
+          "text": "Radyolojik takibe gerek olmaması"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "MTA apikal plug tekniği, 3-5 mm kalınlığında apikal bariyer oluşturarak tedavinin 1-2 seansta tamamlanmasını sağlar. Ca(OH)2 apeksifikasyonu ise 6-24 ay sürebilir ve bu sürede kök kırılma riski artar. Ancak hiçbiri kök gelişimini devam ettirmez; bunun için revaskülarizcasyon (rejeneratif endodonti) gereklidir."
+    },
+    {
+      "id": "q-110",
+      "number": 110,
+      "section": "klinik-bilimler",
+      "subject": "Endodonti",
+      "prompt": "Rejeneratif endodontik tedavide (RET) kullanılan dezenfeksiyon protokolünde triple antibiyotik paste (TAP) içeriği aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amoksisilin, metronidazol, klindamisin"
+        },
+        {
+          "key": "B",
+          "text": "Siprofloksasin, metronidazol, minosiklin"
+        },
+        {
+          "key": "C",
+          "text": "Penisilin, eritromisin, tetrasiklin"
+        },
+        {
+          "key": "D",
+          "text": "Vankomisin, gentamisin, amoksisilin"
+        },
+        {
+          "key": "E",
+          "text": "Klindamisin, siprofloksasin, amoksisilin"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "TAP (Hoshino karışımı): Siprofloksasin + Metronidazol + Minosiklin. Minosiklin diş renklenirmesine neden olabildiğinden modifiye TAP'da yerine klindamisin veya sefaklor kullanılabilir. RET'de minimal mekanik enstrümantasyon ve TAP ile dezenfeksiyon sağlanır."
+    },
+    {
+      "id": "q-111",
+      "number": 111,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Süt dişlerinin sürmesinde ilk süren diş ve ortalama sürme yaşı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Süt üst santral kesici - 6 ay"
+        },
+        {
+          "key": "B",
+          "text": "Süt alt santral kesici - 6-7 ay"
+        },
+        {
+          "key": "C",
+          "text": "Süt alt lateral kesici - 8 ay"
+        },
+        {
+          "key": "D",
+          "text": "Süt alt birinci molar - 12 ay"
+        },
+        {
+          "key": "E",
+          "text": "Süt üst kanin - 16 ay"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "İlk süren süt dişi genellikle alt santral kesicilerdir ve ortalama 6-7 aylık dönemde sürer. Süt dişlenme sırası genellikle: alt santral → üst santral → üst lateral → alt lateral → 1. molar → kanin → 2. molar şeklindedir."
+    },
+    {
+      "id": "q-112",
+      "number": 112,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Çocuk hastada davranış yönetiminde 'söyle-göster-yap' (tell-show-do) tekniğinin temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Çocuğu korkutarak kooperasyon sağlamak"
+        },
+        {
+          "key": "B",
+          "text": "Bilinmeyeni tanıtarak kaygıyı azaltmak ve güven oluşturmak"
+        },
+        {
+          "key": "C",
+          "text": "Tedavi süresini kısaltmak"
+        },
+        {
+          "key": "D",
+          "text": "Ebeveyn katılımını tamamen engellemek"
+        },
+        {
+          "key": "E",
+          "text": "Sedasyon ihtiyacını artırmak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Tell-show-do tekniği, çocuğa yapılacak işlemi yaşına uygun kelimelerle anlatma (tell), aletleri gösterme ve dokunmatik demonstrasyon (show), ardından işlemi gerçekleştirme (do) aşamalarından oluşur. Bilinmezlik korkusunu azaltır."
+    },
+    {
+      "id": "q-113",
+      "number": 113,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Süt molar dişte derin çürük nedeniyle pulpotomi yapılan bir dişte Buckley formokrezolünün (FC) yerine günümüzde tercih edilen materyal aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Çinko oksit öjenol"
+        },
+        {
+          "key": "B",
+          "text": "Kalsiyum hidroksit"
+        },
+        {
+          "key": "C",
+          "text": "MTA veya Biyoseramik materyaller"
+        },
+        {
+          "key": "D",
+          "text": "Glutaraldehit"
+        },
+        {
+          "key": "E",
+          "text": "Cam iyonomer siman"
+        }
+      ],
+      "correctOption": "C",
+      "explanation": "MTA ve biyoseramik materyaller (Biodentine) yüksek biyouyumluluk, alkalen pH ve sert doku oluşumunu uyarma özellikleri ile süt dişi pulpotomisinde formokrezol ve ferrik sülfata alternatif olarak giderek daha fazla tercih edilmektedir. FC'nin mutajenik potansiyeli nedeniyle kullanımı azalmaktadır."
+    },
+    {
+      "id": "q-114",
+      "number": 114,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Erken çocukluk çağı çürüğü (ECC) tanımına göre, hangi yaş grubunda bir veya daha fazla süt dişinde çürük, dolgu veya çürük nedeniyle diş kaybı olması yeterlidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0-36 ay"
+        },
+        {
+          "key": "B",
+          "text": "0-71 ay (6 yaş altı)"
+        },
+        {
+          "key": "C",
+          "text": "6-12 yaş"
+        },
+        {
+          "key": "D",
+          "text": "Yalnızca 1 yaş altı"
+        },
+        {
+          "key": "E",
+          "text": "3-6 yaş"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "ECC, 71 aylık veya daha küçük (6 yaş altı) çocuklarda bir veya daha fazla süt dişinde kaviteli veya kavitesiz çürük lezyonu, çürük nedeniyle dolgu veya diş kaybı olarak tanımlanır (AAPD tanımı). 3 yaşından küçüklerde herhangi bir düz yüzey çürüğü 'şiddetli ECC' olarak kabul edilir."
+    },
+    {
+      "id": "q-115",
+      "number": 115,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Fissür örtücü (sealant) uygulaması için en uygun zaman ve diş aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Süt dişleri sürer sürmez tüm dişlere"
+        },
+        {
+          "key": "B",
+          "text": "Daimi birinci molar sürdükten hemen sonra (6-7 yaş), okluzyon düzlemine ulaştığında"
+        },
+        {
+          "key": "C",
+          "text": "Yalnızca çürüğe başlamış dişlere"
+        },
+        {
+          "key": "D",
+          "text": "Ortodontik tedavi bitiminde"
+        },
+        {
+          "key": "E",
+          "text": "18 yaşından sonra"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Fissür örtücü, daimi birinci molarlar sürdükten hemen sonra (6-7 yaş) ve okluzyon düzlemine tam ulaştığında uygulanmalıdır. Bu dönemde derin pit ve fissürler çürük riskinin en yüksek olduğu zamandır. İkinci molarlar için de 11-13 yaş uygun zamandır."
+    },
+    {
+      "id": "q-116",
+      "number": 116,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Yer tutucu (space maintainer) kullanımında Nance ark apareyinin endikasyonu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alt çenede tek taraflı erken süt dişi kaybı"
+        },
+        {
+          "key": "B",
+          "text": "Üst çenede bilateral erken süt molar dişi kaybı"
+        },
+        {
+          "key": "C",
+          "text": "Anterior dişlerin korunması"
+        },
+        {
+          "key": "D",
+          "text": "Alt çenede anterior crossbite düzeltmesi"
+        },
+        {
+          "key": "E",
+          "text": "Üst çenede genişletme"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Nance ark (palatal ark + akrilik düğme), üst çenede bilateral süt molar kaybında veya daimi birinci molarların mesializasyonunu engellemek için kullanılan sabit yer tutucudur. Alt çenede benzer amaçla lingual holding arch kullanılır."
+    },
+    {
+      "id": "q-117",
+      "number": 117,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Çocuklarda dental travma sonrası en sık yaralanan daimi diş aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Üst lateral kesici"
+        },
+        {
+          "key": "B",
+          "text": "Üst santral kesici"
+        },
+        {
+          "key": "C",
+          "text": "Alt santral kesici"
+        },
+        {
+          "key": "D",
+          "text": "Üst kanin"
+        },
+        {
+          "key": "E",
+          "text": "Alt lateral kesici"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Dental travmalarda en sık etkilenen diş üst santral kesicilerdir (%80). Protrüze insizörler, yetersiz dudak örtüsü ve artmış overjet travma riskini artıran faktörlerdir. Erkek çocuklarda kız çocuklara göre daha sık görülür."
+    },
+    {
+      "id": "q-118",
+      "number": 118,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Paslanmaz çelik kron (SSC) uygulamasının süt molar dişlerde endikasyonu aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yüzeysel mine çürüğü"
+        },
+        {
+          "key": "B",
+          "text": "Geniş çürük nedeniyle konvansiyonel restorasyonun başarısız olacağı, pulpotomi yapılmış veya hipoplazik süt molar dişler"
+        },
+        {
+          "key": "C",
+          "text": "Yalnızca anterior süt dişleri"
+        },
+        {
+          "key": "D",
+          "text": "Periodontitis tanısı olan dişler"
+        },
+        {
+          "key": "E",
+          "text": "Ortodontik tedavi amaçlı"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "SSC endikasyonları: çok yüzlü geniş çürük, pulpotomi/pulpektomi yapılmış dişler, developmental defektler (hipoplazi, AI), yüksek çürük riskli hastalar ve konvansiyonel restorasyonun başarısız olma olasılığı yüksek durumlardır."
+    },
+    {
+      "id": "q-119",
+      "number": 119,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Natal diş (doğumda mevcut diş) ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Her zaman supernumerary diştir ve çekilmelidir"
+        },
+        {
+          "key": "B",
+          "text": "Genellikle alt kesici bölgede görülür ve çoğu süt dişi serisine aittir"
+        },
+        {
+          "key": "C",
+          "text": "Yalnızca sendromik hastalarda görülür"
+        },
+        {
+          "key": "D",
+          "text": "Daimi dişleri etkilemez"
+        },
+        {
+          "key": "E",
+          "text": "Tedavi gerektirmez"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "Natal dişler (doğumda mevcut) en sık alt santral kesici bölgede görülür ve yaklaşık %90'ı süt dişi serisine aittir. Emzirme güçlüğü, Riga-Fede lezyonu veya aspirasyon riski (aşırı mobil ise) varsa çekim düşünülür."
+    },
+    {
+      "id": "q-120",
+      "number": 120,
+      "section": "klinik-bilimler",
+      "subject": "Çocuk Diş Hekimliği - Pedodonti",
+      "prompt": "Silver diamin florür (SDF) uygulamasının çocuk diş hekimliğindeki temel kullanım amacı aşağıdakilerden hangisidir?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Estetik restorasyon yapmak"
+        },
+        {
+          "key": "B",
+          "text": "Çürük lezyonlarını arrest etmek (durdurmak) ve yeni çürük oluşumunu önlemek"
+        },
+        {
+          "key": "C",
+          "text": "Pulpa tedavisi yapmak"
+        },
+        {
+          "key": "D",
+          "text": "Ortodontik tedavide yer tutmak"
+        },
+        {
+          "key": "E",
+          "text": "Diş beyazlatması yapmak"
+        }
+      ],
+      "correctOption": "B",
+      "explanation": "SDF (%38), gümüş iyonlarının antibakteriyel etkisi ve florürün remineralizasyon etkisi ile aktif çürük lezyonlarını arrest eder. Özellikle koopere olmayan çocuklarda, genel anestezi gerektiren hastalarda ve erişim güçlüğü olan durumlarda non-invaziv çürük yönetimi olarak kullanılır. Tedavi edilen bölgede siyah renk değişikliği beklenen bir yan etkidir."
+    }
+  ]
+}
